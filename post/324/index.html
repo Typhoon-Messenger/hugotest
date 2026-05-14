@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="zh-cn" dir="ltr">
+    <head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content=" 递归在编程中是一种非常重要的算法 递归:即方法(函数)自己调用自己的一种特殊编程写法 最典型的递归场景为找出一个文件夹中全部的文件 注意\r退出的条件，否则容易变成无限递归 返回值的传递,确保从最内层，层层传递到最外层 代码\rimport os def get_files_recursion_from_dir(path)-&gt;list: &#34;&#34;&#34;获取指定路径下的全部文件列表 包含全部文件，如果目录不存在就返回空列表 Args: path (str): 被获取的路径 &#34;&#34;&#34; print(f&#34;正在搜索文件：{path}&#34;) file_list = [] if os.path.exists(path): # 判断路径是否存在 for f in os.listdir(path): # 列出该路径下的内容 new_path = path + &#34;/&#34; + f if os.path.isdir(new_path): # 判断指定路径是否为文件夹 file_list += get_files_recursion_from_dir(new_path) else: file_list.append(new_path) else: return [] return file_list if __name__ == &#39;__main__&#39;: print(get_files_recursion_from_dir(&#34;D:/draw.io&#34;)) 输出\r正在搜索文件：D:/draw.io\r正在搜索文件：D:/draw.io/locales\r正在搜索文件：D:/draw.io/resources\r[&#39;D:/draw.io/chrome_100_percent.pak&#39;, &#39;D:/draw.io/chrome_200_percent.pak&#39;, &#39;D:/draw.io/d3dcompiler_47.dll&#39;, &#39;D:/draw.io/draw.io.exe&#39;, &#39;D:/draw.io/ffmpeg.dll&#39;, &#39;D:/draw.io/icudtl.dat&#39;, &#39;D:/draw.io/libEGL.dll&#39;, &#39;D:/draw.io/libGLESv2.dll&#39;, &#39;D:/draw.io/LICENSE.electron.txt&#39;, &#39;D:/draw.io/LICENSES.chromium.html&#39;, &#39;D:/draw.io/locales/af.pak&#39;, &#39;D:/draw.io/locales/am.pak&#39;, &#39;D:/draw.io/locales/ar.pak&#39;, &#39;D:/draw.io/locales/bg.pak&#39;, &#39;D:/draw.io/locales/bn.pak&#39;, &#39;D:/draw.io/locales/ca.pak&#39;, &#39;D:/draw.io/locales/cs.pak&#39;, &#39;D:/draw.io/locales/da.pak&#39;, &#39;D:/draw.io/locales/de.pak&#39;, &#39;D:/draw.io/locales/el.pak&#39;, &#39;D:/draw.io/locales/en-GB.pak&#39;, &#39;D:/draw.io/locales/en-US.pak&#39;, &#39;D:/draw.io/locales/es-419.pak&#39;, &#39;D:/draw.io/locales/es.pak&#39;, &#39;D:/draw.io/locales/et.pak&#39;, &#39;D:/draw.io/locales/fa.pak&#39;, &#39;D:/draw.io/locales/fi.pak&#39;, &#39;D:/draw.io/locales/fil.pak&#39;, &#39;D:/draw.io/locales/fr.pak&#39;, &#39;D:/draw.io/locales/gu.pak&#39;, &#39;D:/draw.io/locales/he.pak&#39;, &#39;D:/draw.io/locales/hi.pak&#39;, &#39;D:/draw.io/locales/hr.pak&#39;, &#39;D:/draw.io/locales/hu.pak&#39;, &#39;D:/draw.io/locales/id.pak&#39;, &#39;D:/draw.io/locales/it.pak&#39;, &#39;D:/draw.io/locales/ja.pak&#39;, &#39;D:/draw.io/locales/kn.pak&#39;, &#39;D:/draw.io/locales/ko.pak&#39;, &#39;D:/draw.io/locales/lt.pak&#39;, &#39;D:/draw.io/locales/lv.pak&#39;, &#39;D:/draw.io/locales/ml.pak&#39;, &#39;D:/draw.io/locales/mr.pak&#39;, &#39;D:/draw.io/locales/ms.pak&#39;, &#39;D:/draw.io/locales/nb.pak&#39;, &#39;D:/draw.io/locales/nl.pak&#39;, &#39;D:/draw.io/locales/pl.pak&#39;, &#39;D:/draw.io/locales/pt-BR.pak&#39;, &#39;D:/draw.io/locales/pt-PT.pak&#39;, &#39;D:/draw.io/locales/ro.pak&#39;, &#39;D:/draw.io/locales/ru.pak&#39;, &#39;D:/draw.io/locales/sk.pak&#39;, &#39;D:/draw.io/locales/sl.pak&#39;, &#39;D:/draw.io/locales/sr.pak&#39;, &#39;D:/draw.io/locales/sv.pak&#39;, &#39;D:/draw.io/locales/sw.pak&#39;, &#39;D:/draw.io/locales/ta.pak&#39;, &#39;D:/draw.io/locales/te.pak&#39;, &#39;D:/draw.io/locales/th.pak&#39;, &#39;D:/draw.io/locales/tr.pak&#39;, &#39;D:/draw.io/locales/uk.pak&#39;, &#39;D:/draw.io/locales/ur.pak&#39;, &#39;D:/draw.io/locales/vi.pak&#39;, &#39;D:/draw.io/locales/zh-CN.pak&#39;, &#39;D:/draw.io/locales/zh-TW.pak&#39;, &#39;D:/draw.io/resources/app-update.yml&#39;, &#39;D:/draw.io/resources/app.asar&#39;, &#39;D:/draw.io/resources/elevate.exe&#39;, &#39;D:/draw.io/resources.pak&#39;, &#39;D:/draw.io/snapshot_blob.bin&#39;, &#39;D:/draw.io/Uninstall draw.io.exe&#39;, &#39;D:/draw.io/v8_context_snapshot.bin&#39;, &#39;D:/draw.io/vk_swiftshader.dll&#39;, &#39;D:/draw.io/vk_swiftshader_icd.json&#39;, &#39;D:/draw.io/vulkan-1.dll&#39;] ">
+<title>[Python]初学递归</title>
+
+
+<link rel="canonical" href="https://example.org/post/324/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
+
+
+<link rel="stylesheet" href="/scss/style.min.59c5eb617b2b83358d0baf163162325d5249a2be44239b430beb29a87c1ddbe4.css"><meta property='og:title' content="[Python]初学递归">
+<meta property='og:description' content=" 递归在编程中是一种非常重要的算法 递归:即方法(函数)自己调用自己的一种特殊编程写法 最典型的递归场景为找出一个文件夹中全部的文件 注意\r退出的条件，否则容易变成无限递归 返回值的传递,确保从最内层，层层传递到最外层 代码\rimport os def get_files_recursion_from_dir(path)-&gt;list: &#34;&#34;&#34;获取指定路径下的全部文件列表 包含全部文件，如果目录不存在就返回空列表 Args: path (str): 被获取的路径 &#34;&#34;&#34; print(f&#34;正在搜索文件：{path}&#34;) file_list = [] if os.path.exists(path): # 判断路径是否存在 for f in os.listdir(path): # 列出该路径下的内容 new_path = path + &#34;/&#34; + f if os.path.isdir(new_path): # 判断指定路径是否为文件夹 file_list += get_files_recursion_from_dir(new_path) else: file_list.append(new_path) else: return [] return file_list if __name__ == &#39;__main__&#39;: print(get_files_recursion_from_dir(&#34;D:/draw.io&#34;)) 输出\r正在搜索文件：D:/draw.io\r正在搜索文件：D:/draw.io/locales\r正在搜索文件：D:/draw.io/resources\r[&#39;D:/draw.io/chrome_100_percent.pak&#39;, &#39;D:/draw.io/chrome_200_percent.pak&#39;, &#39;D:/draw.io/d3dcompiler_47.dll&#39;, &#39;D:/draw.io/draw.io.exe&#39;, &#39;D:/draw.io/ffmpeg.dll&#39;, &#39;D:/draw.io/icudtl.dat&#39;, &#39;D:/draw.io/libEGL.dll&#39;, &#39;D:/draw.io/libGLESv2.dll&#39;, &#39;D:/draw.io/LICENSE.electron.txt&#39;, &#39;D:/draw.io/LICENSES.chromium.html&#39;, &#39;D:/draw.io/locales/af.pak&#39;, &#39;D:/draw.io/locales/am.pak&#39;, &#39;D:/draw.io/locales/ar.pak&#39;, &#39;D:/draw.io/locales/bg.pak&#39;, &#39;D:/draw.io/locales/bn.pak&#39;, &#39;D:/draw.io/locales/ca.pak&#39;, &#39;D:/draw.io/locales/cs.pak&#39;, &#39;D:/draw.io/locales/da.pak&#39;, &#39;D:/draw.io/locales/de.pak&#39;, &#39;D:/draw.io/locales/el.pak&#39;, &#39;D:/draw.io/locales/en-GB.pak&#39;, &#39;D:/draw.io/locales/en-US.pak&#39;, &#39;D:/draw.io/locales/es-419.pak&#39;, &#39;D:/draw.io/locales/es.pak&#39;, &#39;D:/draw.io/locales/et.pak&#39;, &#39;D:/draw.io/locales/fa.pak&#39;, &#39;D:/draw.io/locales/fi.pak&#39;, &#39;D:/draw.io/locales/fil.pak&#39;, &#39;D:/draw.io/locales/fr.pak&#39;, &#39;D:/draw.io/locales/gu.pak&#39;, &#39;D:/draw.io/locales/he.pak&#39;, &#39;D:/draw.io/locales/hi.pak&#39;, &#39;D:/draw.io/locales/hr.pak&#39;, &#39;D:/draw.io/locales/hu.pak&#39;, &#39;D:/draw.io/locales/id.pak&#39;, &#39;D:/draw.io/locales/it.pak&#39;, &#39;D:/draw.io/locales/ja.pak&#39;, &#39;D:/draw.io/locales/kn.pak&#39;, &#39;D:/draw.io/locales/ko.pak&#39;, &#39;D:/draw.io/locales/lt.pak&#39;, &#39;D:/draw.io/locales/lv.pak&#39;, &#39;D:/draw.io/locales/ml.pak&#39;, &#39;D:/draw.io/locales/mr.pak&#39;, &#39;D:/draw.io/locales/ms.pak&#39;, &#39;D:/draw.io/locales/nb.pak&#39;, &#39;D:/draw.io/locales/nl.pak&#39;, &#39;D:/draw.io/locales/pl.pak&#39;, &#39;D:/draw.io/locales/pt-BR.pak&#39;, &#39;D:/draw.io/locales/pt-PT.pak&#39;, &#39;D:/draw.io/locales/ro.pak&#39;, &#39;D:/draw.io/locales/ru.pak&#39;, &#39;D:/draw.io/locales/sk.pak&#39;, &#39;D:/draw.io/locales/sl.pak&#39;, &#39;D:/draw.io/locales/sr.pak&#39;, &#39;D:/draw.io/locales/sv.pak&#39;, &#39;D:/draw.io/locales/sw.pak&#39;, &#39;D:/draw.io/locales/ta.pak&#39;, &#39;D:/draw.io/locales/te.pak&#39;, &#39;D:/draw.io/locales/th.pak&#39;, &#39;D:/draw.io/locales/tr.pak&#39;, &#39;D:/draw.io/locales/uk.pak&#39;, &#39;D:/draw.io/locales/ur.pak&#39;, &#39;D:/draw.io/locales/vi.pak&#39;, &#39;D:/draw.io/locales/zh-CN.pak&#39;, &#39;D:/draw.io/locales/zh-TW.pak&#39;, &#39;D:/draw.io/resources/app-update.yml&#39;, &#39;D:/draw.io/resources/app.asar&#39;, &#39;D:/draw.io/resources/elevate.exe&#39;, &#39;D:/draw.io/resources.pak&#39;, &#39;D:/draw.io/snapshot_blob.bin&#39;, &#39;D:/draw.io/Uninstall draw.io.exe&#39;, &#39;D:/draw.io/v8_context_snapshot.bin&#39;, &#39;D:/draw.io/vk_swiftshader.dll&#39;, &#39;D:/draw.io/vk_swiftshader_icd.json&#39;, &#39;D:/draw.io/vulkan-1.dll&#39;] ">
+<meta property='og:url' content='https://example.org/post/324/'>
+<meta property='og:site_name' content='瞎几把扯'>
+<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='python' /><meta property='article:tag' content='递归' /><meta property='article:tag' content='算法' /><meta property='article:published_time' content='2025-01-20T03:07:00&#43;08:00'/><meta property='article:modified_time' content='2025-01-20T03:07:00&#43;08:00'/>
+<meta name="twitter:title" content="[Python]初学递归">
+<meta name="twitter:description" content=" 递归在编程中是一种非常重要的算法 递归:即方法(函数)自己调用自己的一种特殊编程写法 最典型的递归场景为找出一个文件夹中全部的文件 注意\r退出的条件，否则容易变成无限递归 返回值的传递,确保从最内层，层层传递到最外层 代码\rimport os def get_files_recursion_from_dir(path)-&gt;list: &#34;&#34;&#34;获取指定路径下的全部文件列表 包含全部文件，如果目录不存在就返回空列表 Args: path (str): 被获取的路径 &#34;&#34;&#34; print(f&#34;正在搜索文件：{path}&#34;) file_list = [] if os.path.exists(path): # 判断路径是否存在 for f in os.listdir(path): # 列出该路径下的内容 new_path = path + &#34;/&#34; + f if os.path.isdir(new_path): # 判断指定路径是否为文件夹 file_list += get_files_recursion_from_dir(new_path) else: file_list.append(new_path) else: return [] return file_list if __name__ == &#39;__main__&#39;: print(get_files_recursion_from_dir(&#34;D:/draw.io&#34;)) 输出\r正在搜索文件：D:/draw.io\r正在搜索文件：D:/draw.io/locales\r正在搜索文件：D:/draw.io/resources\r[&#39;D:/draw.io/chrome_100_percent.pak&#39;, &#39;D:/draw.io/chrome_200_percent.pak&#39;, &#39;D:/draw.io/d3dcompiler_47.dll&#39;, &#39;D:/draw.io/draw.io.exe&#39;, &#39;D:/draw.io/ffmpeg.dll&#39;, &#39;D:/draw.io/icudtl.dat&#39;, &#39;D:/draw.io/libEGL.dll&#39;, &#39;D:/draw.io/libGLESv2.dll&#39;, &#39;D:/draw.io/LICENSE.electron.txt&#39;, &#39;D:/draw.io/LICENSES.chromium.html&#39;, &#39;D:/draw.io/locales/af.pak&#39;, &#39;D:/draw.io/locales/am.pak&#39;, &#39;D:/draw.io/locales/ar.pak&#39;, &#39;D:/draw.io/locales/bg.pak&#39;, &#39;D:/draw.io/locales/bn.pak&#39;, &#39;D:/draw.io/locales/ca.pak&#39;, &#39;D:/draw.io/locales/cs.pak&#39;, &#39;D:/draw.io/locales/da.pak&#39;, &#39;D:/draw.io/locales/de.pak&#39;, &#39;D:/draw.io/locales/el.pak&#39;, &#39;D:/draw.io/locales/en-GB.pak&#39;, &#39;D:/draw.io/locales/en-US.pak&#39;, &#39;D:/draw.io/locales/es-419.pak&#39;, &#39;D:/draw.io/locales/es.pak&#39;, &#39;D:/draw.io/locales/et.pak&#39;, &#39;D:/draw.io/locales/fa.pak&#39;, &#39;D:/draw.io/locales/fi.pak&#39;, &#39;D:/draw.io/locales/fil.pak&#39;, &#39;D:/draw.io/locales/fr.pak&#39;, &#39;D:/draw.io/locales/gu.pak&#39;, &#39;D:/draw.io/locales/he.pak&#39;, &#39;D:/draw.io/locales/hi.pak&#39;, &#39;D:/draw.io/locales/hr.pak&#39;, &#39;D:/draw.io/locales/hu.pak&#39;, &#39;D:/draw.io/locales/id.pak&#39;, &#39;D:/draw.io/locales/it.pak&#39;, &#39;D:/draw.io/locales/ja.pak&#39;, &#39;D:/draw.io/locales/kn.pak&#39;, &#39;D:/draw.io/locales/ko.pak&#39;, &#39;D:/draw.io/locales/lt.pak&#39;, &#39;D:/draw.io/locales/lv.pak&#39;, &#39;D:/draw.io/locales/ml.pak&#39;, &#39;D:/draw.io/locales/mr.pak&#39;, &#39;D:/draw.io/locales/ms.pak&#39;, &#39;D:/draw.io/locales/nb.pak&#39;, &#39;D:/draw.io/locales/nl.pak&#39;, &#39;D:/draw.io/locales/pl.pak&#39;, &#39;D:/draw.io/locales/pt-BR.pak&#39;, &#39;D:/draw.io/locales/pt-PT.pak&#39;, &#39;D:/draw.io/locales/ro.pak&#39;, &#39;D:/draw.io/locales/ru.pak&#39;, &#39;D:/draw.io/locales/sk.pak&#39;, &#39;D:/draw.io/locales/sl.pak&#39;, &#39;D:/draw.io/locales/sr.pak&#39;, &#39;D:/draw.io/locales/sv.pak&#39;, &#39;D:/draw.io/locales/sw.pak&#39;, &#39;D:/draw.io/locales/ta.pak&#39;, &#39;D:/draw.io/locales/te.pak&#39;, &#39;D:/draw.io/locales/th.pak&#39;, &#39;D:/draw.io/locales/tr.pak&#39;, &#39;D:/draw.io/locales/uk.pak&#39;, &#39;D:/draw.io/locales/ur.pak&#39;, &#39;D:/draw.io/locales/vi.pak&#39;, &#39;D:/draw.io/locales/zh-CN.pak&#39;, &#39;D:/draw.io/locales/zh-TW.pak&#39;, &#39;D:/draw.io/resources/app-update.yml&#39;, &#39;D:/draw.io/resources/app.asar&#39;, &#39;D:/draw.io/resources/elevate.exe&#39;, &#39;D:/draw.io/resources.pak&#39;, &#39;D:/draw.io/snapshot_blob.bin&#39;, &#39;D:/draw.io/Uninstall draw.io.exe&#39;, &#39;D:/draw.io/v8_context_snapshot.bin&#39;, &#39;D:/draw.io/vk_swiftshader.dll&#39;, &#39;D:/draw.io/vk_swiftshader_icd.json&#39;, &#39;D:/draw.io/vulkan-1.dll&#39;] ">
+    </head>
+    <body class="
+    article-page
+    ">
+    <script>
+        (function() {
+            const colorSchemeKey = 'StackColorScheme';
+            if(!localStorage.getItem(colorSchemeKey)){
+                localStorage.setItem(colorSchemeKey, "auto");
+            }
+        })();
+    </script><script>
+    (function() {
+        const colorSchemeKey = 'StackColorScheme';
+        const colorSchemeItem = localStorage.getItem(colorSchemeKey);
+        const supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches === true;
+
+        if (colorSchemeItem == 'dark' || colorSchemeItem === 'auto' && supportDarkMode) {
+            
+
+            document.documentElement.dataset.scheme = 'dark';
+        } else {
+            document.documentElement.dataset.scheme = 'light';
+        }
+    })();
+</script>
+<div class="container main-container flex on-phone--column compact"><aside class="sidebar left-sidebar sticky ">
+    <button class="hamburger hamburger--spin" type="button" id="toggle-menu" aria-label="">
+        <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+        </span>
+    </button>
+
+    <header>
+        
+        
+        <div class="site-meta">
+            <h1 class="site-name"><a href="/">瞎几把扯</a></h1>
+            <h2 class="site-description"></h2>
+        </div>
+    </header><ol class="menu" id="main-menu">
+        
+        
+        
+        <li >
+            <a href='/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <polyline points="5 12 3 12 12 3 21 12 19 12" />
+  <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+  <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+</svg>
+
+
+
+                
+                <span>主页</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/page/about/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="7" r="4" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+</svg>
+
+
+
+                
+                <span>About</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/page/archives/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <rect x="3" y="4" width="18" height="4" rx="2" />
+  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
+  <line x1="10" y1="12" x2="14" y2="12" />
+</svg>
+
+
+
+                
+                <span>Archives</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/page/search/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="10" cy="10" r="7" />
+  <line x1="21" y1="21" x2="15" y2="15" />
+</svg>
+
+
+
+                
+                <span>Search</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/page/links/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-link" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M10 14a3.5 3.5 0 0 0 5 0l4 -4a3.5 3.5 0 0 0 -5 -5l-.5 .5" />
+  <path d="M14 10a3.5 3.5 0 0 0 -5 0l-4 4a3.5 3.5 0 0 0 5 5l.5 -.5" />
+</svg>
+
+
+
+                
+                <span>Links</span>
+            </a>
+        </li>
+        
+        <li class="menu-bottom-section">
+            <ol class="menu">
+
+                
+                    <li id="dark-mode-toggle">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-left" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="8" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-right" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="16" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <span></span>
+                    </li>
+                
+            </ol>
+        </li>
+    </ol>
+</aside>
+
+    
+
+            <main class="main full-width">
+    <article class="main-article">
+    <header class="article-header">
+
+    <div class="article-details">
+    
+    <header class="article-category">
+        
+            
+            
+            
+            <a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/" style="background-color: hsl(237, 60%, 84%); color: hsl(237, 60%, 15%);">
+                学习笔记
+            </a>
+        
+    </header>
+    
+
+    <div class="article-title-wrapper">
+        <h2 class="article-title">
+            <a href="/post/324/">[Python]初学递归</a>
+        </h2>
+    
+        
+    </div>
+
+    
+    
+    
+    
+    
+    
+    
+    <footer class="article-meta">
+        
+            <div class="inline-meta">
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
+  <circle cx="18" cy="18" r="4" />
+  <path d="M15 3v4" />
+  <path d="M7 3v4" />
+  <path d="M3 11h16" />
+  <path d="M18 16.496v1.504l1 1" />
+</svg>
+                    <time class="article-time--published" datetime='2025-01-20T03:07:00&#43;08:00'>Monday, January 20, 2025</time>
+                
+
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <polyline points="12 7 12 12 15 15" />
+</svg>
+
+
+
+                    <time class="article-time--reading">
+                        
+                    </time>
+                
+            </div>
+        
+
+        
+
+        
+    </footer>
+    
+</div>
+
+</header>
+
+    
+
+    <section class="article-content">
+    
+    
+    <ul>
+<li><strong>递归</strong>在编程中是一种非常重要的<em><strong>算法</strong></em></li>
+<li><strong>递归</strong>:即方法(函数)自己调用自己的一种特殊编程写法</li>
+<li>最典型的<strong>递归场景</strong>为找出一个文件夹中全部的<em><strong>文件</strong></em></li>
+</ul>
+<h1 id="注意">注意
+</h1><ul>
+<li>退出的条件，否则容易变成无限递归</li>
+<li>返回值的传递,确保从最内层，层层传递到最外层</li>
+</ul>
+<p><img alt="递归示意图" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://s21.ax1x.com/2025/01/20/pEkfKtU.jpg"></p>
+<h1 id="代码">代码
+</h1><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">import</span> os
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">def</span> <span style="color:#a6e22e">get_files_recursion_from_dir</span>(path)<span style="color:#f92672">-&gt;</span>list:
+</span></span><span style="display:flex;"><span>    <span style="color:#e6db74">&#34;&#34;&#34;获取指定路径下的全部文件列表
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">    包含全部文件，如果目录不存在就返回空列表
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">    Args:
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">        path (str): 被获取的路径
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">    &#34;&#34;&#34;</span>
+</span></span><span style="display:flex;"><span>    print(<span style="color:#e6db74">f</span><span style="color:#e6db74">&#34;正在搜索文件：</span><span style="color:#e6db74">{</span>path<span style="color:#e6db74">}</span><span style="color:#e6db74">&#34;</span>)
+</span></span><span style="display:flex;"><span>    file_list <span style="color:#f92672">=</span> []
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">if</span> os<span style="color:#f92672">.</span>path<span style="color:#f92672">.</span>exists(path):    <span style="color:#75715e"># 判断路径是否存在</span>
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">for</span> f <span style="color:#f92672">in</span> os<span style="color:#f92672">.</span>listdir(path):      <span style="color:#75715e"># 列出该路径下的内容</span>
+</span></span><span style="display:flex;"><span>            new_path <span style="color:#f92672">=</span> path <span style="color:#f92672">+</span> <span style="color:#e6db74">&#34;/&#34;</span> <span style="color:#f92672">+</span> f
+</span></span><span style="display:flex;"><span>            <span style="color:#66d9ef">if</span> os<span style="color:#f92672">.</span>path<span style="color:#f92672">.</span>isdir(new_path): <span style="color:#75715e"># 判断指定路径是否为文件夹</span>
+</span></span><span style="display:flex;"><span>                file_list <span style="color:#f92672">+=</span> get_files_recursion_from_dir(new_path)
+</span></span><span style="display:flex;"><span>            <span style="color:#66d9ef">else</span>:
+</span></span><span style="display:flex;"><span>                file_list<span style="color:#f92672">.</span>append(new_path)        
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">else</span>:
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">return</span> []
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> file_list
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">if</span> __name__ <span style="color:#f92672">==</span> <span style="color:#e6db74">&#39;__main__&#39;</span>:
+</span></span><span style="display:flex;"><span>    print(get_files_recursion_from_dir(<span style="color:#e6db74">&#34;D:/draw.io&#34;</span>))
+</span></span></code></pre></div><h1 id="输出">输出
+</h1><pre tabindex="0"><code>正在搜索文件：D:/draw.io
+正在搜索文件：D:/draw.io/locales
+正在搜索文件：D:/draw.io/resources
+[&#39;D:/draw.io/chrome_100_percent.pak&#39;, &#39;D:/draw.io/chrome_200_percent.pak&#39;, &#39;D:/draw.io/d3dcompiler_47.dll&#39;, &#39;D:/draw.io/draw.io.exe&#39;, &#39;D:/draw.io/ffmpeg.dll&#39;, &#39;D:/draw.io/icudtl.dat&#39;, &#39;D:/draw.io/libEGL.dll&#39;, &#39;D:/draw.io/libGLESv2.dll&#39;, &#39;D:/draw.io/LICENSE.electron.txt&#39;, &#39;D:/draw.io/LICENSES.chromium.html&#39;, &#39;D:/draw.io/locales/af.pak&#39;, &#39;D:/draw.io/locales/am.pak&#39;, &#39;D:/draw.io/locales/ar.pak&#39;, &#39;D:/draw.io/locales/bg.pak&#39;, &#39;D:/draw.io/locales/bn.pak&#39;, 
+&#39;D:/draw.io/locales/ca.pak&#39;, &#39;D:/draw.io/locales/cs.pak&#39;, &#39;D:/draw.io/locales/da.pak&#39;, &#39;D:/draw.io/locales/de.pak&#39;, &#39;D:/draw.io/locales/el.pak&#39;, &#39;D:/draw.io/locales/en-GB.pak&#39;, &#39;D:/draw.io/locales/en-US.pak&#39;, &#39;D:/draw.io/locales/es-419.pak&#39;, &#39;D:/draw.io/locales/es.pak&#39;, &#39;D:/draw.io/locales/et.pak&#39;, &#39;D:/draw.io/locales/fa.pak&#39;, &#39;D:/draw.io/locales/fi.pak&#39;, &#39;D:/draw.io/locales/fil.pak&#39;, &#39;D:/draw.io/locales/fr.pak&#39;, &#39;D:/draw.io/locales/gu.pak&#39;, &#39;D:/draw.io/locales/he.pak&#39;, &#39;D:/draw.io/locales/hi.pak&#39;, &#39;D:/draw.io/locales/hr.pak&#39;, &#39;D:/draw.io/locales/hu.pak&#39;, &#39;D:/draw.io/locales/id.pak&#39;, &#39;D:/draw.io/locales/it.pak&#39;, &#39;D:/draw.io/locales/ja.pak&#39;, &#39;D:/draw.io/locales/kn.pak&#39;, &#39;D:/draw.io/locales/ko.pak&#39;, &#39;D:/draw.io/locales/lt.pak&#39;, &#39;D:/draw.io/locales/lv.pak&#39;, &#39;D:/draw.io/locales/ml.pak&#39;, &#39;D:/draw.io/locales/mr.pak&#39;, &#39;D:/draw.io/locales/ms.pak&#39;, &#39;D:/draw.io/locales/nb.pak&#39;, &#39;D:/draw.io/locales/nl.pak&#39;, &#39;D:/draw.io/locales/pl.pak&#39;, &#39;D:/draw.io/locales/pt-BR.pak&#39;, &#39;D:/draw.io/locales/pt-PT.pak&#39;, &#39;D:/draw.io/locales/ro.pak&#39;, &#39;D:/draw.io/locales/ru.pak&#39;, &#39;D:/draw.io/locales/sk.pak&#39;, &#39;D:/draw.io/locales/sl.pak&#39;, &#39;D:/draw.io/locales/sr.pak&#39;, &#39;D:/draw.io/locales/sv.pak&#39;, &#39;D:/draw.io/locales/sw.pak&#39;, &#39;D:/draw.io/locales/ta.pak&#39;, &#39;D:/draw.io/locales/te.pak&#39;, &#39;D:/draw.io/locales/th.pak&#39;, &#39;D:/draw.io/locales/tr.pak&#39;, &#39;D:/draw.io/locales/uk.pak&#39;, &#39;D:/draw.io/locales/ur.pak&#39;, &#39;D:/draw.io/locales/vi.pak&#39;, &#39;D:/draw.io/locales/zh-CN.pak&#39;, &#39;D:/draw.io/locales/zh-TW.pak&#39;, &#39;D:/draw.io/resources/app-update.yml&#39;, &#39;D:/draw.io/resources/app.asar&#39;, &#39;D:/draw.io/resources/elevate.exe&#39;, &#39;D:/draw.io/resources.pak&#39;, &#39;D:/draw.io/snapshot_blob.bin&#39;, &#39;D:/draw.io/Uninstall draw.io.exe&#39;, &#39;D:/draw.io/v8_context_snapshot.bin&#39;, &#39;D:/draw.io/vk_swiftshader.dll&#39;, &#39;D:/draw.io/vk_swiftshader_icd.json&#39;, &#39;D:/draw.io/vulkan-1.dll&#39;]
+</code></pre>
+</section>
+
+
+    <footer class="article-meta article-footer">
+    
+    <section class="article-tags">
+        
+            <a href="/tags/python/">Python</a>
+        
+            <a href="/tags/%E9%80%92%E5%BD%92/">递归</a>
+        
+            <a href="/tags/%E7%AE%97%E6%B3%95/">算法</a>
+        
+    </section>
+
+
+    </footer>
+
+
+    
+</article>
+
+    
+
+    
+
+<aside>
+    <h2 class="section-title"></h2>
+    <div class="subsection-list">
+        <div class="article-list--tile">
+            
+                
+<article class="">
+    <a href="/post/323/">
+        
+
+        <div class="article-details">
+            <h2 class="article-title">[Python]初学socket</h2>
+        </div>
+    </a>
+</article>
+            
+                
+<article class="">
+    <a href="/post/322/">
+        
+
+        <div class="article-details">
+            <h2 class="article-title">[Python]初学多线程</h2>
+        </div>
+    </a>
+</article>
+            
+                
+<article class="">
+    <a href="/post/321/">
+        
+
+        <div class="article-details">
+            <h2 class="article-title">[Python]设计模式</h2>
+        </div>
+    </a>
+</article>
+            
+                
+<article class="">
+    <a href="/post/320/">
+        
+
+        <div class="article-details">
+            <h2 class="article-title">[Python]装饰器</h2>
+        </div>
+    </a>
+</article>
+            
+                
+<article class="">
+    <a href="/post/319/">
+        
+
+        <div class="article-details">
+            <h2 class="article-title">[Python]初学闭包</h2>
+        </div>
+    </a>
+</article>
+            
+        </div>
+    </div>
+</aside>
+
+     
+    
+        
+
+        <div class="disqus-container">
+    
+</div>
+
+<style>
+    .disqus-container {
+        background-color: var(--card-background);
+        border-radius: var(--card-border-radius);
+        box-shadow: var(--shadow-l1);
+        padding: var(--card-padding);
+    }
+</style>
+
+<script>
+    window.addEventListener('onColorSchemeChange', (e) => {
+        if (typeof DISQUS == 'object') {
+            DISQUS.reset({
+                reload: true
+            });
+        }
+    })
+</script>
+
+    
+
+    <footer class="site-footer">
+    <section class="copyright">
+        &copy; 
+        
+        2026 瞎几把扯
+    </section>
+    
+    <section class="powerby">
+         <br />
+        
+    </section>
+</footer>
+
+
+    
+
+
+
+<script type="module">
+    import gallery from '\/ts\/gallery.js';
+
+    const articleContent = document.querySelector('.article-content');
+    const shouldLoad = articleContent && (articleContent.querySelectorAll('figure').length > 0 || articleContent.querySelectorAll('img.gallery-image').length > 0);
+    
+    if (shouldLoad) {
+        gallery(articleContent);
+
+        const PhotoSwipeLightbox = (await import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe-lightbox.esm.min.js")).default;
+        const styleHref = "https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.css";
+
+        const styleTag = document.createElement('link');
+        styleTag.rel = 'stylesheet';
+        styleTag.href = styleHref;
+        document.head.appendChild(styleTag);
+
+        const lightbox = new PhotoSwipeLightbox({
+            gallerySelector: '.article-content',
+            childSelector: 'figure a.image-link',
+            pswpModule: () => import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.esm.min.js")
+        });
+        lightbox.init();
+    }
+</script>
+
+    
+
+            </main>
+        </div>
+        
+<script type="text/javascript" src="/ts/main.d00997a2f4a6ce525f496da0c3ae6ad392b0468b8a9024f23309fdfc75c67a35.js" defer></script>
+
+
+    </body>
+</html>

@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="zh-cn" dir="ltr">
+    <head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="前段时间重装了遍电脑，用百度的方法试了很多遍都安装不上net3.5。 虽说这玩意win10自带了更高的版本，但有些软件并不兼容，运行这类软件时仍弹出“需要安装net3.5”的提示。 问题不光出现在这，甚至是在我绝地求生中莫名其妙的闪退，完了还给我提示这个。 今晚无意间逛着52论坛，碰巧发现一位大神将net3.5提取出来制成一键安装包。\n工具作者：\r@jidesheng6\n注意事项：\r不支持Win10以下的机器 该工具编写框架为.netframework 4.7.2 最低Win10版本必须保证是1507的版本（Bulid版本号：10240） Winform的程序会根据物理设备的分辨率显示方式会有些不同，所以如果发现一些控件偏移，属于正常事件 WIN10 LSTB环境下有可能会运行错误 支持添加CAB文件，以内部版本号命名即可 请和目录下的CabFiles目录配合使用 运行截图\r博主的环境是：Windows 10 Enterprise (18363) 操作完毕后可以看到在Windows功能里.net3.5已开启 下载地址：\r电信云盘\n">
+<title>Windows10:一键离线安装NetFrameWork3.5</title>
+
+
+<link rel="canonical" href="https://example.org/post/158/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
+
+
+<link rel="stylesheet" href="/scss/style.min.59c5eb617b2b83358d0baf163162325d5249a2be44239b430beb29a87c1ddbe4.css"><meta property='og:title' content="Windows10:一键离线安装NetFrameWork3.5">
+<meta property='og:description' content="前段时间重装了遍电脑，用百度的方法试了很多遍都安装不上net3.5。 虽说这玩意win10自带了更高的版本，但有些软件并不兼容，运行这类软件时仍弹出“需要安装net3.5”的提示。 问题不光出现在这，甚至是在我绝地求生中莫名其妙的闪退，完了还给我提示这个。 今晚无意间逛着52论坛，碰巧发现一位大神将net3.5提取出来制成一键安装包。\n工具作者：\r@jidesheng6\n注意事项：\r不支持Win10以下的机器 该工具编写框架为.netframework 4.7.2 最低Win10版本必须保证是1507的版本（Bulid版本号：10240） Winform的程序会根据物理设备的分辨率显示方式会有些不同，所以如果发现一些控件偏移，属于正常事件 WIN10 LSTB环境下有可能会运行错误 支持添加CAB文件，以内部版本号命名即可 请和目录下的CabFiles目录配合使用 运行截图\r博主的环境是：Windows 10 Enterprise (18363) 操作完毕后可以看到在Windows功能里.net3.5已开启 下载地址：\r电信云盘\n">
+<meta property='og:url' content='https://example.org/post/158/'>
+<meta property='og:site_name' content='瞎几把扯'>
+<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='NetFrameWork' /><meta property='article:tag' content='windows' /><meta property='article:published_time' content='2021-07-18T05:05:00&#43;08:00'/><meta property='article:modified_time' content='2021-07-18T05:05:00&#43;08:00'/>
+<meta name="twitter:title" content="Windows10:一键离线安装NetFrameWork3.5">
+<meta name="twitter:description" content="前段时间重装了遍电脑，用百度的方法试了很多遍都安装不上net3.5。 虽说这玩意win10自带了更高的版本，但有些软件并不兼容，运行这类软件时仍弹出“需要安装net3.5”的提示。 问题不光出现在这，甚至是在我绝地求生中莫名其妙的闪退，完了还给我提示这个。 今晚无意间逛着52论坛，碰巧发现一位大神将net3.5提取出来制成一键安装包。\n工具作者：\r@jidesheng6\n注意事项：\r不支持Win10以下的机器 该工具编写框架为.netframework 4.7.2 最低Win10版本必须保证是1507的版本（Bulid版本号：10240） Winform的程序会根据物理设备的分辨率显示方式会有些不同，所以如果发现一些控件偏移，属于正常事件 WIN10 LSTB环境下有可能会运行错误 支持添加CAB文件，以内部版本号命名即可 请和目录下的CabFiles目录配合使用 运行截图\r博主的环境是：Windows 10 Enterprise (18363) 操作完毕后可以看到在Windows功能里.net3.5已开启 下载地址：\r电信云盘\n">
+    </head>
+    <body class="
+    article-page
+    ">
+    <script>
+        (function() {
+            const colorSchemeKey = 'StackColorScheme';
+            if(!localStorage.getItem(colorSchemeKey)){
+                localStorage.setItem(colorSchemeKey, "auto");
+            }
+        })();
+    </script><script>
+    (function() {
+        const colorSchemeKey = 'StackColorScheme';
+        const colorSchemeItem = localStorage.getItem(colorSchemeKey);
+        const supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches === true;
+
+        if (colorSchemeItem == 'dark' || colorSchemeItem === 'auto' && supportDarkMode) {
+            
+
+            document.documentElement.dataset.scheme = 'dark';
+        } else {
+            document.documentElement.dataset.scheme = 'light';
+        }
+    })();
+</script>
+<div class="container main-container flex on-phone--column compact"><aside class="sidebar left-sidebar sticky ">
+    <button class="hamburger hamburger--spin" type="button" id="toggle-menu" aria-label="">
+        <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+        </span>
+    </button>
+
+    <header>
+        
+        
+        <div class="site-meta">
+            <h1 class="site-name"><a href="/">瞎几把扯</a></h1>
+            <h2 class="site-description"></h2>
+        </div>
+    </header><ol class="menu" id="main-menu">
+        
+        
+        
+        <li >
+            <a href='/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <polyline points="5 12 3 12 12 3 21 12 19 12" />
+  <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+  <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+</svg>
+
+
+
+                
+                <span>主页</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/page/about/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="7" r="4" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+</svg>
+
+
+
+                
+                <span>About</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/page/archives/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <rect x="3" y="4" width="18" height="4" rx="2" />
+  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
+  <line x1="10" y1="12" x2="14" y2="12" />
+</svg>
+
+
+
+                
+                <span>Archives</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/page/search/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="10" cy="10" r="7" />
+  <line x1="21" y1="21" x2="15" y2="15" />
+</svg>
+
+
+
+                
+                <span>Search</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/page/links/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-link" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M10 14a3.5 3.5 0 0 0 5 0l4 -4a3.5 3.5 0 0 0 -5 -5l-.5 .5" />
+  <path d="M14 10a3.5 3.5 0 0 0 -5 0l-4 4a3.5 3.5 0 0 0 5 5l.5 -.5" />
+</svg>
+
+
+
+                
+                <span>Links</span>
+            </a>
+        </li>
+        
+        <li class="menu-bottom-section">
+            <ol class="menu">
+
+                
+                    <li id="dark-mode-toggle">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-left" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="8" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-right" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="16" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <span></span>
+                    </li>
+                
+            </ol>
+        </li>
+    </ol>
+</aside>
+
+    
+
+            <main class="main full-width">
+    <article class="main-article">
+    <header class="article-header">
+
+    <div class="article-details">
+    
+    <header class="article-category">
+        
+            
+            
+            
+            <a href="/categories/%E5%BA%94%E7%94%A8%E6%8E%A8%E8%8D%90/" style="background-color: hsl(330, 60%, 84%); color: hsl(330, 60%, 15%);">
+                应用推荐
+            </a>
+        
+    </header>
+    
+
+    <div class="article-title-wrapper">
+        <h2 class="article-title">
+            <a href="/post/158/">Windows10:一键离线安装NetFrameWork3.5</a>
+        </h2>
+    
+        
+    </div>
+
+    
+    
+    
+    
+    
+    
+    
+    <footer class="article-meta">
+        
+            <div class="inline-meta">
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
+  <circle cx="18" cy="18" r="4" />
+  <path d="M15 3v4" />
+  <path d="M7 3v4" />
+  <path d="M3 11h16" />
+  <path d="M18 16.496v1.504l1 1" />
+</svg>
+                    <time class="article-time--published" datetime='2021-07-18T05:05:00&#43;08:00'>Sunday, July 18, 2021</time>
+                
+
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <polyline points="12 7 12 12 15 15" />
+</svg>
+
+
+
+                    <time class="article-time--reading">
+                        
+                    </time>
+                
+            </div>
+        
+
+        
+
+        
+    </footer>
+    
+</div>
+
+</header>
+
+    
+
+    <section class="article-content">
+    
+    
+    <p>前段时间重装了遍电脑，用百度的方法试了很多遍都安装不上net3.5。
+虽说这玩意win10自带了更高的版本，但有些软件并不兼容，运行这类软件时仍弹出“需要安装net3.5”的提示。
+问题不光出现在这，甚至是在我绝地求生中莫名其妙的闪退，完了还给我提示这个。
+今晚无意间逛着52论坛，碰巧发现一位大神将net3.5提取出来制成一键安装包。</p>
+<h2 id="工具作者">工具作者：
+</h2><p><a class="link" href="https://www.52pojie.cn/home.php?mod=space&amp;uid=504730&amp;do=thread&amp;view=me&amp;from=space"  target="_blank" rel="noopener"
+    >@jidesheng6</a></p>
+<h2 id="注意事项">注意事项：
+</h2><ul>
+<li>不支持Win10以下的机器</li>
+<li>该工具编写框架为.netframework 4.7.2</li>
+<li>最低Win10版本必须保证是1507的版本（Bulid版本号：10240）</li>
+<li>Winform的程序会根据物理设备的分辨率显示方式会有些不同，所以如果发现一些控件偏移，属于正常事件</li>
+<li>WIN10 LSTB环境下有可能会运行错误</li>
+<li>支持添加CAB文件，以内部版本号命名即可</li>
+<li>请和目录下的CabFiles目录配合使用</li>
+</ul>
+<h2 id="运行截图">运行截图
+</h2><p>博主的环境是：Windows 10 Enterprise (18363)
+<img alt="2021-07-18_043047.webp" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://www.imcry.vip/usr/uploads/2021/07/3824624733.webp">
+操作完毕后可以看到在Windows功能里.net3.5已开启
+<img alt="2021-07-18_043201.webp" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://www.imcry.vip/usr/uploads/2021/07/3115867287.webp"></p>
+<h2 id="下载地址">下载地址：
+</h2><p><a class="link" href="https://cloud.189.cn/web/share?code=Enuea2iamQ73"  target="_blank" rel="noopener"
+    >电信云盘</a></p>
+
+</section>
+
+
+    <footer class="article-meta article-footer">
+    
+    <section class="article-tags">
+        
+            <a href="/tags/netframework/">NetFrameWork</a>
+        
+            <a href="/tags/windows/">Windows</a>
+        
+    </section>
+
+
+    </footer>
+
+
+    
+</article>
+
+    
+
+    
+
+<aside>
+    <h2 class="section-title"></h2>
+    <div class="subsection-list">
+        <div class="article-list--tile">
+            
+                
+<article class="">
+    <a href="/post/91/">
+        
+
+        <div class="article-details">
+            <h2 class="article-title">使用Windows自带的虚拟机：Hyper-V</h2>
+        </div>
+    </a>
+</article>
+            
+        </div>
+    </div>
+</aside>
+
+     
+    
+        
+
+        <div class="disqus-container">
+    
+</div>
+
+<style>
+    .disqus-container {
+        background-color: var(--card-background);
+        border-radius: var(--card-border-radius);
+        box-shadow: var(--shadow-l1);
+        padding: var(--card-padding);
+    }
+</style>
+
+<script>
+    window.addEventListener('onColorSchemeChange', (e) => {
+        if (typeof DISQUS == 'object') {
+            DISQUS.reset({
+                reload: true
+            });
+        }
+    })
+</script>
+
+    
+
+    <footer class="site-footer">
+    <section class="copyright">
+        &copy; 
+        
+        2026 瞎几把扯
+    </section>
+    
+    <section class="powerby">
+         <br />
+        
+    </section>
+</footer>
+
+
+    
+
+
+
+<script type="module">
+    import gallery from '\/ts\/gallery.js';
+
+    const articleContent = document.querySelector('.article-content');
+    const shouldLoad = articleContent && (articleContent.querySelectorAll('figure').length > 0 || articleContent.querySelectorAll('img.gallery-image').length > 0);
+    
+    if (shouldLoad) {
+        gallery(articleContent);
+
+        const PhotoSwipeLightbox = (await import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe-lightbox.esm.min.js")).default;
+        const styleHref = "https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.css";
+
+        const styleTag = document.createElement('link');
+        styleTag.rel = 'stylesheet';
+        styleTag.href = styleHref;
+        document.head.appendChild(styleTag);
+
+        const lightbox = new PhotoSwipeLightbox({
+            gallerySelector: '.article-content',
+            childSelector: 'figure a.image-link',
+            pswpModule: () => import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.esm.min.js")
+        });
+        lightbox.init();
+    }
+</script>
+
+    
+
+            </main>
+        </div>
+        
+<script type="text/javascript" src="/ts/main.d00997a2f4a6ce525f496da0c3ae6ad392b0468b8a9024f23309fdfc75c67a35.js" defer></script>
+
+
+    </body>
+</html>

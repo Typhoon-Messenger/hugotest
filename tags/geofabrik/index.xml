@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Geofabrik on 瞎几把扯</title>
+        <link>https://example.org/tags/geofabrik/</link>
+        <description>Recent content in Geofabrik on 瞎几把扯</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <lastBuildDate>Sat, 09 May 2026 22:10:00 +0800</lastBuildDate><atom:link href="https://example.org/tags/geofabrik/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>规划佬狂喜：一键下载国内常用地理数据</title>
+            <link>https://example.org/post/335/</link>
+            <pubDate>Sat, 09 May 2026 22:10:00 +0800</pubDate>
+            <guid>https://example.org/post/335/</guid>
+            <description>&lt;p&gt;&lt;strong&gt;GeoFabrik&lt;/strong&gt;是一家德国公司，定期从&lt;strong&gt;OpenStreetMap&lt;/strong&gt;的全球数据库中下载数据，然后按照地理区域进行分割和处理，生成方便下载和使用的数据文件。&lt;/p&gt;&#xA;&lt;h1 id=&#34;数据下载&#34;&gt;数据下载&#xD;&#xA;&lt;/h1&gt;&lt;p&gt;我国大陆数据链接：&lt;a class=&#34;link&#34; href=&#34;https://download.geofabrik.de/asia/china.html&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xD;&#xA;    &gt;https://download.geofabrik.de/asia/china.html&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h1 id=&#34;数据时间&#34;&gt;数据时间&#xD;&#xA;&lt;/h1&gt;&lt;p&gt;按照&lt;strong&gt;Geofabrik&lt;/strong&gt;网站页面的说法，通常&lt;em&gt;每天更新一次&lt;/em&gt;。&lt;/p&gt;&#xA;&lt;h1 id=&#34;数据内容&#34;&gt;数据内容&#xD;&#xA;&lt;/h1&gt;&lt;p&gt;国内数据按照省份或直辖市划分。&#xA;至少包含了如下数据：&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;行政区划区域&lt;/li&gt;&#xA;&lt;li&gt;建筑物轮廓&lt;/li&gt;&#xA;&lt;li&gt;自然地貌&lt;/li&gt;&#xA;&lt;li&gt;土地利用类型&lt;/li&gt;&#xA;&lt;li&gt;居民点&lt;/li&gt;&#xA;&lt;li&gt;线状和面状水系&lt;/li&gt;&#xA;&lt;li&gt;道路网络&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;效果截图&#34;&gt;效果截图&#xD;&#xA;&lt;/h1&gt;&lt;p&gt;以&lt;strong&gt;湖北省&lt;/strong&gt;为例。&#xA;&lt;img loading=&#34;lazy&#34; sizes=&#34;(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px&#34; src=&#34;https://s41.ax1x.com/2026/05/09/peLU9Mt.png&#34;&gt;&lt;/p&gt;&#xA;</description>
+        </item></channel>
+</rss>

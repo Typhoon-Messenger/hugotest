@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="zh-cn" dir="ltr">
+    <head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="设计模式就是一种编程套路，使用特定的套路得到特定的效果。\n单例模式\r优点\r节省内存 节省创建对象的开销 代码\rdl.py\nclass apple: pass pingguo = apple() 设计模式-单例.py\nfrom dl import pingguo pg1 = pingguo pg2 = pingguo print(pg1) print(pg2) 输出\r&lt;dl.apple object at 0x00000534D057A090&gt;\r&lt;dl.apple object at 0x00000534D057A090&gt; 工厂模式\r优点\r大批量创建对象的时候有统一的入口，易于代码维护 当发生修改，仅修改工厂类的创建方法即可 符合现实世界的模式，即由工厂来制作产品(对象) 代码\rclass animal: pass class dog(animal): pass class cat(animal): pass class pig(animal): pass class animalFactory: def get_animal(self,animal_type:str): if animal_type == &#39;d&#39;: return dog() elif animal_type == &#39;c&#39;: return cat() elif animal_type == &#39;p&#39;: return pig() dongwu = animalFactory() gou = dongwu.get_animal(&#39;d&#39;) mao = dongwu.get_animal(&#39;c&#39;) zhu = dongwu.get_animal(&#39;p&#39;) print(gou) print(mao) print(zhu) 输出\r&lt;__main__.dog object at 0x0000020BD057A210&gt;\r&lt;__main__.cat object at 0x0000020BD057A390&gt;\r&lt;__main__.pig object at 0x0000020BD057A510&gt; ">
+<title>[Python]设计模式</title>
+
+
+<link rel="canonical" href="https://example.org/post/321/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
+
+
+<link rel="stylesheet" href="/scss/style.min.59c5eb617b2b83358d0baf163162325d5249a2be44239b430beb29a87c1ddbe4.css"><meta property='og:title' content="[Python]设计模式">
+<meta property='og:description' content="设计模式就是一种编程套路，使用特定的套路得到特定的效果。\n单例模式\r优点\r节省内存 节省创建对象的开销 代码\rdl.py\nclass apple: pass pingguo = apple() 设计模式-单例.py\nfrom dl import pingguo pg1 = pingguo pg2 = pingguo print(pg1) print(pg2) 输出\r&lt;dl.apple object at 0x00000534D057A090&gt;\r&lt;dl.apple object at 0x00000534D057A090&gt; 工厂模式\r优点\r大批量创建对象的时候有统一的入口，易于代码维护 当发生修改，仅修改工厂类的创建方法即可 符合现实世界的模式，即由工厂来制作产品(对象) 代码\rclass animal: pass class dog(animal): pass class cat(animal): pass class pig(animal): pass class animalFactory: def get_animal(self,animal_type:str): if animal_type == &#39;d&#39;: return dog() elif animal_type == &#39;c&#39;: return cat() elif animal_type == &#39;p&#39;: return pig() dongwu = animalFactory() gou = dongwu.get_animal(&#39;d&#39;) mao = dongwu.get_animal(&#39;c&#39;) zhu = dongwu.get_animal(&#39;p&#39;) print(gou) print(mao) print(zhu) 输出\r&lt;__main__.dog object at 0x0000020BD057A210&gt;\r&lt;__main__.cat object at 0x0000020BD057A390&gt;\r&lt;__main__.pig object at 0x0000020BD057A510&gt; ">
+<meta property='og:url' content='https://example.org/post/321/'>
+<meta property='og:site_name' content='瞎几把扯'>
+<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='python' /><meta property='article:tag' content='设计模式' /><meta property='article:published_time' content='2025-01-15T02:39:00&#43;08:00'/><meta property='article:modified_time' content='2025-01-15T02:39:00&#43;08:00'/>
+<meta name="twitter:title" content="[Python]设计模式">
+<meta name="twitter:description" content="设计模式就是一种编程套路，使用特定的套路得到特定的效果。\n单例模式\r优点\r节省内存 节省创建对象的开销 代码\rdl.py\nclass apple: pass pingguo = apple() 设计模式-单例.py\nfrom dl import pingguo pg1 = pingguo pg2 = pingguo print(pg1) print(pg2) 输出\r&lt;dl.apple object at 0x00000534D057A090&gt;\r&lt;dl.apple object at 0x00000534D057A090&gt; 工厂模式\r优点\r大批量创建对象的时候有统一的入口，易于代码维护 当发生修改，仅修改工厂类的创建方法即可 符合现实世界的模式，即由工厂来制作产品(对象) 代码\rclass animal: pass class dog(animal): pass class cat(animal): pass class pig(animal): pass class animalFactory: def get_animal(self,animal_type:str): if animal_type == &#39;d&#39;: return dog() elif animal_type == &#39;c&#39;: return cat() elif animal_type == &#39;p&#39;: return pig() dongwu = animalFactory() gou = dongwu.get_animal(&#39;d&#39;) mao = dongwu.get_animal(&#39;c&#39;) zhu = dongwu.get_animal(&#39;p&#39;) print(gou) print(mao) print(zhu) 输出\r&lt;__main__.dog object at 0x0000020BD057A210&gt;\r&lt;__main__.cat object at 0x0000020BD057A390&gt;\r&lt;__main__.pig object at 0x0000020BD057A510&gt; ">
+    </head>
+    <body class="
+    article-page
+    ">
+    <script>
+        (function() {
+            const colorSchemeKey = 'StackColorScheme';
+            if(!localStorage.getItem(colorSchemeKey)){
+                localStorage.setItem(colorSchemeKey, "auto");
+            }
+        })();
+    </script><script>
+    (function() {
+        const colorSchemeKey = 'StackColorScheme';
+        const colorSchemeItem = localStorage.getItem(colorSchemeKey);
+        const supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches === true;
+
+        if (colorSchemeItem == 'dark' || colorSchemeItem === 'auto' && supportDarkMode) {
+            
+
+            document.documentElement.dataset.scheme = 'dark';
+        } else {
+            document.documentElement.dataset.scheme = 'light';
+        }
+    })();
+</script>
+<div class="container main-container flex on-phone--column compact"><aside class="sidebar left-sidebar sticky ">
+    <button class="hamburger hamburger--spin" type="button" id="toggle-menu" aria-label="">
+        <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+        </span>
+    </button>
+
+    <header>
+        
+        
+        <div class="site-meta">
+            <h1 class="site-name"><a href="/">瞎几把扯</a></h1>
+            <h2 class="site-description"></h2>
+        </div>
+    </header><ol class="menu" id="main-menu">
+        
+        
+        
+        <li >
+            <a href='/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <polyline points="5 12 3 12 12 3 21 12 19 12" />
+  <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+  <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+</svg>
+
+
+
+                
+                <span>主页</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/page/about/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="7" r="4" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+</svg>
+
+
+
+                
+                <span>About</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/page/archives/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <rect x="3" y="4" width="18" height="4" rx="2" />
+  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
+  <line x1="10" y1="12" x2="14" y2="12" />
+</svg>
+
+
+
+                
+                <span>Archives</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/page/search/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="10" cy="10" r="7" />
+  <line x1="21" y1="21" x2="15" y2="15" />
+</svg>
+
+
+
+                
+                <span>Search</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/page/links/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-link" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M10 14a3.5 3.5 0 0 0 5 0l4 -4a3.5 3.5 0 0 0 -5 -5l-.5 .5" />
+  <path d="M14 10a3.5 3.5 0 0 0 -5 0l-4 4a3.5 3.5 0 0 0 5 5l.5 -.5" />
+</svg>
+
+
+
+                
+                <span>Links</span>
+            </a>
+        </li>
+        
+        <li class="menu-bottom-section">
+            <ol class="menu">
+
+                
+                    <li id="dark-mode-toggle">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-left" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="8" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-right" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="16" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <span></span>
+                    </li>
+                
+            </ol>
+        </li>
+    </ol>
+</aside>
+
+    
+
+            <main class="main full-width">
+    <article class="main-article">
+    <header class="article-header">
+
+    <div class="article-details">
+    
+    <header class="article-category">
+        
+            
+            
+            
+            <a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/" style="background-color: hsl(237, 60%, 84%); color: hsl(237, 60%, 15%);">
+                学习笔记
+            </a>
+        
+    </header>
+    
+
+    <div class="article-title-wrapper">
+        <h2 class="article-title">
+            <a href="/post/321/">[Python]设计模式</a>
+        </h2>
+    
+        
+    </div>
+
+    
+    
+    
+    
+    
+    
+    
+    <footer class="article-meta">
+        
+            <div class="inline-meta">
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
+  <circle cx="18" cy="18" r="4" />
+  <path d="M15 3v4" />
+  <path d="M7 3v4" />
+  <path d="M3 11h16" />
+  <path d="M18 16.496v1.504l1 1" />
+</svg>
+                    <time class="article-time--published" datetime='2025-01-15T02:39:00&#43;08:00'>Wednesday, January 15, 2025</time>
+                
+
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <polyline points="12 7 12 12 15 15" />
+</svg>
+
+
+
+                    <time class="article-time--reading">
+                        
+                    </time>
+                
+            </div>
+        
+
+        
+
+        
+    </footer>
+    
+</div>
+
+</header>
+
+    
+
+    <section class="article-content">
+    
+    
+    <p>设计模式就是一种编程套路，使用特定的套路得到特定的效果。</p>
+<h1 id="单例模式">单例模式
+</h1><h2 id="优点">优点
+</h2><ul>
+<li>节省内存</li>
+<li>节省创建对象的开销</li>
+</ul>
+<h2 id="代码">代码
+</h2>
+    <blockquote>
+        <p>dl.py</p>
+
+    </blockquote>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">apple</span>:
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">pass</span>
+</span></span><span style="display:flex;"><span>pingguo <span style="color:#f92672">=</span> apple()
+</span></span></code></pre></div>
+    <blockquote>
+        <p>设计模式-单例.py</p>
+
+    </blockquote>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">from</span> dl <span style="color:#f92672">import</span> pingguo
+</span></span><span style="display:flex;"><span>pg1 <span style="color:#f92672">=</span> pingguo
+</span></span><span style="display:flex;"><span>pg2 <span style="color:#f92672">=</span> pingguo
+</span></span><span style="display:flex;"><span>print(pg1)
+</span></span><span style="display:flex;"><span>print(pg2)
+</span></span></code></pre></div><h2 id="输出">输出
+</h2><pre tabindex="0"><code>&lt;dl.apple object at 0x00000534D057A090&gt;
+&lt;dl.apple object at 0x00000534D057A090&gt;
+</code></pre><h1 id="工厂模式">工厂模式
+</h1><h2 id="优点-1">优点
+</h2><ul>
+<li>大批量创建对象的时候有统一的入口，易于代码维护</li>
+<li>当发生修改，仅修改工厂类的创建方法即可</li>
+<li>符合现实世界的模式，即由工厂来制作产品(对象)</li>
+</ul>
+<h2 id="代码-1">代码
+</h2><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">animal</span>:
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">pass</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">dog</span>(animal):
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">pass</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">cat</span>(animal):
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">pass</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">pig</span>(animal):
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">pass</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">animalFactory</span>:
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">def</span> <span style="color:#a6e22e">get_animal</span>(self,animal_type:str):
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">if</span> animal_type <span style="color:#f92672">==</span> <span style="color:#e6db74">&#39;d&#39;</span>:
+</span></span><span style="display:flex;"><span>            <span style="color:#66d9ef">return</span> dog()
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">elif</span> animal_type <span style="color:#f92672">==</span> <span style="color:#e6db74">&#39;c&#39;</span>:
+</span></span><span style="display:flex;"><span>            <span style="color:#66d9ef">return</span> cat()
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">elif</span> animal_type <span style="color:#f92672">==</span> <span style="color:#e6db74">&#39;p&#39;</span>:
+</span></span><span style="display:flex;"><span>            <span style="color:#66d9ef">return</span> pig()
+</span></span><span style="display:flex;"><span>dongwu <span style="color:#f92672">=</span> animalFactory()
+</span></span><span style="display:flex;"><span>gou <span style="color:#f92672">=</span> dongwu<span style="color:#f92672">.</span>get_animal(<span style="color:#e6db74">&#39;d&#39;</span>)
+</span></span><span style="display:flex;"><span>mao <span style="color:#f92672">=</span> dongwu<span style="color:#f92672">.</span>get_animal(<span style="color:#e6db74">&#39;c&#39;</span>)
+</span></span><span style="display:flex;"><span>zhu <span style="color:#f92672">=</span> dongwu<span style="color:#f92672">.</span>get_animal(<span style="color:#e6db74">&#39;p&#39;</span>)
+</span></span><span style="display:flex;"><span>print(gou)
+</span></span><span style="display:flex;"><span>print(mao)
+</span></span><span style="display:flex;"><span>print(zhu)
+</span></span></code></pre></div><h2 id="输出-1">输出
+</h2><pre tabindex="0"><code>&lt;__main__.dog object at 0x0000020BD057A210&gt;
+&lt;__main__.cat object at 0x0000020BD057A390&gt;
+&lt;__main__.pig object at 0x0000020BD057A510&gt;
+</code></pre>
+</section>
+
+
+    <footer class="article-meta article-footer">
+    
+    <section class="article-tags">
+        
+            <a href="/tags/python/">Python</a>
+        
+            <a href="/tags/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/">设计模式</a>
+        
+    </section>
+
+
+    </footer>
+
+
+    
+</article>
+
+    
+
+    
+
+<aside>
+    <h2 class="section-title"></h2>
+    <div class="subsection-list">
+        <div class="article-list--tile">
+            
+                
+<article class="">
+    <a href="/post/320/">
+        
+
+        <div class="article-details">
+            <h2 class="article-title">[Python]装饰器</h2>
+        </div>
+    </a>
+</article>
+            
+                
+<article class="">
+    <a href="/post/319/">
+        
+
+        <div class="article-details">
+            <h2 class="article-title">[Python]初学闭包</h2>
+        </div>
+    </a>
+</article>
+            
+        </div>
+    </div>
+</aside>
+
+     
+    
+        
+
+        <div class="disqus-container">
+    
+</div>
+
+<style>
+    .disqus-container {
+        background-color: var(--card-background);
+        border-radius: var(--card-border-radius);
+        box-shadow: var(--shadow-l1);
+        padding: var(--card-padding);
+    }
+</style>
+
+<script>
+    window.addEventListener('onColorSchemeChange', (e) => {
+        if (typeof DISQUS == 'object') {
+            DISQUS.reset({
+                reload: true
+            });
+        }
+    })
+</script>
+
+    
+
+    <footer class="site-footer">
+    <section class="copyright">
+        &copy; 
+        
+        2026 瞎几把扯
+    </section>
+    
+    <section class="powerby">
+         <br />
+        
+    </section>
+</footer>
+
+
+    
+
+
+
+<script type="module">
+    import gallery from '\/ts\/gallery.js';
+
+    const articleContent = document.querySelector('.article-content');
+    const shouldLoad = articleContent && (articleContent.querySelectorAll('figure').length > 0 || articleContent.querySelectorAll('img.gallery-image').length > 0);
+    
+    if (shouldLoad) {
+        gallery(articleContent);
+
+        const PhotoSwipeLightbox = (await import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe-lightbox.esm.min.js")).default;
+        const styleHref = "https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.css";
+
+        const styleTag = document.createElement('link');
+        styleTag.rel = 'stylesheet';
+        styleTag.href = styleHref;
+        document.head.appendChild(styleTag);
+
+        const lightbox = new PhotoSwipeLightbox({
+            gallerySelector: '.article-content',
+            childSelector: 'figure a.image-link',
+            pswpModule: () => import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.esm.min.js")
+        });
+        lightbox.init();
+    }
+</script>
+
+    
+
+            </main>
+        </div>
+        
+<script type="text/javascript" src="/ts/main.d00997a2f4a6ce525f496da0c3ae6ad392b0468b8a9024f23309fdfc75c67a35.js" defer></script>
+
+
+    </body>
+</html>

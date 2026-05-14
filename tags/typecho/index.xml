@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Typecho on 瞎几把扯</title>
+        <link>https://example.org/tags/typecho/</link>
+        <description>Recent content in Typecho on 瞎几把扯</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <lastBuildDate>Mon, 11 May 2020 13:42:00 +0800</lastBuildDate><atom:link href="https://example.org/tags/typecho/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>Typecho文章里的超链接用新标签页打开</title>
+            <link>https://example.org/post/41/</link>
+            <pubDate>Mon, 11 May 2020 13:42:00 +0800</pubDate>
+            <guid>https://example.org/post/41/</guid>
+            <description>&lt;p&gt;以 &lt;strong&gt;Typecho 1.1&lt;/strong&gt; 版本为例&#xA;打开 &lt;em&gt;&lt;strong&gt;var/HyperDown.php&lt;/strong&gt;&lt;/em&gt; ，目标第398行&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;&amp;quot;&amp;lt;a href=\&amp;quot;{$self-&amp;gt;_definitions[$matches[2]]}\&amp;quot;&amp;gt;{$escaped}&amp;lt;/a&amp;gt;&amp;quot;&#xD;&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;p&gt;将其修改为：&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;&amp;quot;&amp;lt;a target=\&amp;quot;_blank\&amp;quot; href=\&amp;quot;{$self-&amp;gt;_definitions[$matches[2]]}\&amp;quot;&amp;gt;{$escaped}&amp;lt;/a&amp;gt;&amp;quot;&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;</description>
+        </item></channel>
+</rss>

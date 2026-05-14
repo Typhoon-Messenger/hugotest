@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>SketchUp on 瞎几把扯</title>
+        <link>https://example.org/tags/sketchup/</link>
+        <description>Recent content in SketchUp on 瞎几把扯</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <lastBuildDate>Mon, 04 Jul 2022 17:21:00 +0800</lastBuildDate><atom:link href="https://example.org/tags/sketchup/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>学习小记：SketchUp</title>
+            <link>https://example.org/post/218/</link>
+            <pubDate>Mon, 04 Jul 2022 17:21:00 +0800</pubDate>
+            <guid>https://example.org/post/218/</guid>
+            <description>&lt;p&gt;===&lt;/p&gt;&#xA;&lt;p&gt;快捷键（&lt;em&gt;L&lt;/em&gt;），使用方法与&lt;strong&gt;AutoCAD&lt;/strong&gt;类似。&#xA;与轴平行：确定一个起点，然后使其与一条轴线颜色&#xA;指定数值：确定一个起点，输入数值（毫米）并观察右小角 &lt;em&gt;长度&lt;/em&gt; 编辑框的变化，回车。&#xA;特别注意，个别用户的初始化单位不同，例如单位为米，则需要以下操作&#xA;&lt;img alt=&#34;01.webp&#34; loading=&#34;lazy&#34; sizes=&#34;(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px&#34; src=&#34;https://www.imcry.vip/usr/uploads/2022/07/3440982622.webp&#34;&gt;&#xA;&lt;img alt=&#34;02.webp&#34; loading=&#34;lazy&#34; sizes=&#34;(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px&#34; src=&#34;https://www.imcry.vip/usr/uploads/2022/07/2113649227.webp&#34;&gt;&lt;/p&gt;&#xA;&lt;h1 id=&#34;橡皮擦&#34;&gt;Ⅱ橡皮擦&#xD;&#xA;&lt;/h1&gt;&lt;p&gt;快捷键（&lt;em&gt;E&lt;/em&gt;）&#xA;方法：滑动擦除、点击对象擦除&lt;/p&gt;&#xA;&lt;h1 id=&#34;矩形&#34;&gt;Ⅲ矩形&#xD;&#xA;&lt;/h1&gt;&lt;p&gt;快捷键（&lt;em&gt;R&lt;/em&gt;）&#xA;指定长宽：确定一个起点，输入长宽的数值并用英文逗号&lt;code&gt;,&lt;/code&gt;隔开两者，例如 &lt;code&gt;2000,3000&lt;/code&gt;&#xA;切换绘制平面：单机键盘方向&lt;em&gt;左键&lt;/em&gt;&lt;/p&gt;&#xA;&lt;h1 id=&#34;圆&#34;&gt;Ⅳ圆&#xD;&#xA;&lt;/h1&gt;&lt;p&gt;快捷键（&lt;em&gt;C&lt;/em&gt;）&#xA;边数：决定这个对象的平滑程度，边数越大则越平滑&#xA;修改边数：在确定起点前输入数值并回车&#xA;指定半径：确定一个起点，然后输入指定数值并回车&lt;/p&gt;&#xA;&lt;h1 id=&#34;多边形&#34;&gt;Ⅴ多边形&#xD;&#xA;&lt;/h1&gt;&lt;p&gt;修改边数：在确定起点前输入数值并回车&lt;/p&gt;&#xA;&lt;h1 id=&#34;移动&#34;&gt;Ⅵ移动&#xD;&#xA;&lt;/h1&gt;&lt;p&gt;快捷键（&lt;em&gt;M&lt;/em&gt;）&#xA;方法：鼠标选中后拖动、指定位移、拷贝&#xA;拷贝：&#xA;① 延展拷贝：按下&lt;em&gt;Ctrl&lt;/em&gt;后选中一个对象，输入指定数值，确定第一个副本的位置后可以输入&lt;code&gt;*6&lt;/code&gt;，代表间隔指定数值继续复制6个此对象&#xA;② 范围拷贝：按下&lt;em&gt;Ctrl&lt;/em&gt;后选中一个对象，输入指定数值，确定第一个副本的位置将作为边界，输入&lt;code&gt;/6&lt;/code&gt;，代表在你所确定的范围内系统自动计算间隔继续复制5个此对象。&lt;/p&gt;&#xA;</description>
+        </item></channel>
+</rss>

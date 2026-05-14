@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>NetFrameWork on 瞎几把扯</title>
+        <link>https://example.org/tags/netframework/</link>
+        <description>Recent content in NetFrameWork on 瞎几把扯</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <lastBuildDate>Sun, 18 Jul 2021 05:05:00 +0800</lastBuildDate><atom:link href="https://example.org/tags/netframework/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>Windows10:一键离线安装NetFrameWork3.5</title>
+            <link>https://example.org/post/158/</link>
+            <pubDate>Sun, 18 Jul 2021 05:05:00 +0800</pubDate>
+            <guid>https://example.org/post/158/</guid>
+            <description>&lt;p&gt;前段时间重装了遍电脑，用百度的方法试了很多遍都安装不上net3.5。&#xA;虽说这玩意win10自带了更高的版本，但有些软件并不兼容，运行这类软件时仍弹出“需要安装net3.5”的提示。&#xA;问题不光出现在这，甚至是在我绝地求生中莫名其妙的闪退，完了还给我提示这个。&#xA;今晚无意间逛着52论坛，碰巧发现一位大神将net3.5提取出来制成一键安装包。&lt;/p&gt;&#xA;&lt;h2 id=&#34;工具作者&#34;&gt;工具作者：&#xD;&#xA;&lt;/h2&gt;&lt;p&gt;&lt;a class=&#34;link&#34; href=&#34;https://www.52pojie.cn/home.php?mod=space&amp;amp;uid=504730&amp;amp;do=thread&amp;amp;view=me&amp;amp;from=space&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xD;&#xA;    &gt;@jidesheng6&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;注意事项&#34;&gt;注意事项：&#xD;&#xA;&lt;/h2&gt;&lt;ul&gt;&#xA;&lt;li&gt;不支持Win10以下的机器&lt;/li&gt;&#xA;&lt;li&gt;该工具编写框架为.netframework 4.7.2&lt;/li&gt;&#xA;&lt;li&gt;最低Win10版本必须保证是1507的版本（Bulid版本号：10240）&lt;/li&gt;&#xA;&lt;li&gt;Winform的程序会根据物理设备的分辨率显示方式会有些不同，所以如果发现一些控件偏移，属于正常事件&lt;/li&gt;&#xA;&lt;li&gt;WIN10 LSTB环境下有可能会运行错误&lt;/li&gt;&#xA;&lt;li&gt;支持添加CAB文件，以内部版本号命名即可&lt;/li&gt;&#xA;&lt;li&gt;请和目录下的CabFiles目录配合使用&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;运行截图&#34;&gt;运行截图&#xD;&#xA;&lt;/h2&gt;&lt;p&gt;博主的环境是：Windows 10 Enterprise (18363)&#xA;&lt;img alt=&#34;2021-07-18_043047.webp&#34; loading=&#34;lazy&#34; sizes=&#34;(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px&#34; src=&#34;https://www.imcry.vip/usr/uploads/2021/07/3824624733.webp&#34;&gt;&#xA;操作完毕后可以看到在Windows功能里.net3.5已开启&#xA;&lt;img alt=&#34;2021-07-18_043201.webp&#34; loading=&#34;lazy&#34; sizes=&#34;(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px&#34; src=&#34;https://www.imcry.vip/usr/uploads/2021/07/3115867287.webp&#34;&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;下载地址&#34;&gt;下载地址：&#xD;&#xA;&lt;/h2&gt;&lt;p&gt;&lt;a class=&#34;link&#34; href=&#34;https://cloud.189.cn/web/share?code=Enuea2iamQ73&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xD;&#xA;    &gt;电信云盘&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item></channel>
+</rss>

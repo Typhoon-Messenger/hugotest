@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>日记 on 瞎几把扯</title>
+        <link>https://example.org/tags/%E6%97%A5%E8%AE%B0/</link>
+        <description>Recent content in 日记 on 瞎几把扯</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <lastBuildDate>Thu, 25 Jun 2020 22:14:00 +0800</lastBuildDate><atom:link href="https://example.org/tags/%E6%97%A5%E8%AE%B0/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>2020年端午小记</title>
+            <link>https://example.org/post/79/</link>
+            <pubDate>Thu, 25 Jun 2020 22:14:00 +0800</pubDate>
+            <guid>https://example.org/post/79/</guid>
+            <description>&lt;p&gt;不知道从何时起，我似乎对假期没了兴趣。&#xA;收到放假通知的那一刻，心情反而变得紧张起来。&#xA;两个星期的作业将这短短的两天假期塞得满满，距离2021届高考的那一天越来越近，一点儿准备也没有。&lt;/p&gt;&#xA;&lt;h2 id=&#34;上半天&#34;&gt;上半天&#xD;&#xA;&lt;/h2&gt;&lt;p&gt;坐在电脑前思考，一次次规划着未来，回神过后却心感无力。&lt;/p&gt;&#xA;&lt;h2 id=&#34;下半天&#34;&gt;下半天&#xD;&#xA;&lt;/h2&gt;&lt;p&gt;闲来没事，打开了这个荒废已久的博客，除了蜘蛛会光顾这里恐怕也找不到什么人。&#xA;随便点开自己博客上的文章，图片的大小和尺寸引起了我的注意，想起昨晚看过的一篇其他格式的图片和webp图片的对比文章。&#xA;兴趣一下子就来了，我想把博客大部分的图片都转换成这种格式。&#xA;因为这webp格式的图片既省带宽又能提速，能把2.6MB的png压成1.1MB的webp&#xA;&lt;img alt=&#34;转换前后大小对比&#34; loading=&#34;lazy&#34; sizes=&#34;(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px&#34; src=&#34;https://tu.sunpma.com/imgs/2020/06/ac4654846744cc10.webp&#34;&gt;&#xA;先把文章中的图片全都下载到本地，然后再打开转换工具，并将这些处理过的图片重新上传并引用。&#xA;&lt;img alt=&#34;源图片地址&#34; loading=&#34;lazy&#34; sizes=&#34;(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px&#34; src=&#34;https://tu.sunpma.com/imgs/2020/06/139aed6527cc249b.webp&#34;&gt;&#xA;幸亏之前够懒，博客放到发臭都不会去打理，操作10来篇文章便完成了工作，&#xA;优化后的访问速度还算可以，就先这样吧。&#xA;&lt;img alt=&#34;操作界面&#34; loading=&#34;lazy&#34; sizes=&#34;(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px&#34; src=&#34;https://tu.sunpma.com/imgs/2020/06/396eabaa7944aa86.webp&#34;&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;推工具&#34;&gt;推工具&#xD;&#xA;&lt;/h2&gt;&lt;p&gt;软件用的 &lt;strong&gt;WebPconvPortable&lt;/strong&gt;&#xA;官网：&lt;a class=&#34;link&#34; href=&#34;http://www.romeolight.com/products/webpconv/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xD;&#xA;    &gt;www.romeolight.com/products/webpconv/&lt;/a&gt;&#xA;绿色版打包：&lt;a class=&#34;link&#34; href=&#34;https://imcry.lanzoux.com/i6HQSe199oh&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xD;&#xA;    &gt;&amp;raquo; 蓝奏网盘 &amp;laquo;&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item></channel>
+</rss>

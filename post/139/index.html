@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="zh-cn" dir="ltr">
+    <head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="打开一个目标（斗鱼）视频的网页，在当前页面进入开发者工具的&quot;Network&quot;。 点击监听按钮旁边的搜索按钮调出左边的搜索界面。\n清零\r先关闭监听状态，清除抓到的数据，再开启监听。\n抓包\r刷新网页，等待网页加载完毕后关闭监听状态。\n搜索\r来到左边的搜索界面，搜索 “m3u8” 。\n分析\r从得到的搜索结果来看， 前11项为视频片段（.ts文件）的请求， 第12项为m3u8的请求，这个文件相当于视频片段（.ts文件）清单 第13项为一个post获取m3u8地址的请求，如图所见。 得到返回的json文本\n{\r&quot;error&quot;:0,\r&quot;data&quot;:{\r&quot;timestamp&quot;:7200,\r&quot;thumb_video&quot;:{\r&quot;high&quot;:{\r&quot;url&quot;:&quot;https://play-tx-recpub.douyucdn2.cn/wsd-tx-rec-pub/record/HLS/live-288016rlols5_2010/288016rlols5-2010-1610276828.m3u8?tlink=6022fbcd&amp;tplay=6023886d&amp;exper=0&amp;nlimit=5&amp;us=afa201da74fcc295d4ef528c21121501&amp;sign=5509ebfd9ab8f4a82b545e3af3048bf5&amp;u=121610897&amp;d=afa201da74fcc295d4ef528c21121501&amp;ct=web&amp;vid=18250951&amp;pt=2&amp;cdn=tx&quot;\r},\r&quot;normal&quot;:{\r&quot;url&quot;:&quot;https://play-tx-recpub.douyucdn2.cn/wsd-tx-rec-pub/record/HLS/live-288016rlols5_1510/288016rlols5-1510-1610276859.m3u8?tlink=6022fbcd&amp;tplay=6023886d&amp;exper=0&amp;nlimit=5&amp;us=afa201da74fcc295d4ef528c21121501&amp;sign=81bfb94aae7731f1881a963636617a13&amp;u=121610897&amp;d=afa201da74fcc295d4ef528c21121501&amp;ct=web&amp;vid=18250951&amp;pt=2&amp;cdn=tx&quot;\r},\r&quot;super&quot;:{\r&quot;url&quot;:&quot;https://play-tx-recpub.douyucdn2.cn/wsd-tx-rec-pub/record/HLS/live-288016rlols5_3980/288016rlols5-3980-1610276828.m3u8?tlink=6022fbcd&amp;tplay=6023886d&amp;exper=0&amp;nlimit=5&amp;us=afa201da74fcc295d4ef528c21121501&amp;sign=bf74dcb48a1644b287760e57d5625057&amp;u=121610897&amp;d=afa201da74fcc295d4ef528c21121501&amp;ct=web&amp;vid=18250951&amp;pt=2&amp;cdn=tx&quot;\r}\r},\r&quot;p2pmeta&quot;:{\r&quot;p2p&quot;:0\r}\r}}\rhigh 可能指高清 normal 可能指超清 super 可能指原画\n下载\rhttps://play-tx-recpub.douyucdn2.cn/wsd-tx-rec-pub/record/HLS/live-288016rlols5_3980/288016rlols5-3980-1610276828.m3u8?tlink=6022fbcd&amp;tplay=6023886d&amp;exper=0&amp;nlimit=5&amp;us=afa201da74fcc295d4ef528c21121501&amp;sign=bf74dcb48a1644b287760e57d5625057&amp;u=121610897&amp;d=afa201da74fcc295d4ef528c21121501&amp;ct=web&amp;vid=18250951&amp;pt=2&amp;cdn=tx\r这里就用super的url放入m3u8工具中下载，如图 最后\r大功告成！！ m3u8下载工具：imcry.lanzouw.com/icnMrlizpdc\n">
+<title>记一次抓包斗鱼视频并下载</title>
+
+
+<link rel="canonical" href="https://example.org/post/139/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
+
+
+<link rel="stylesheet" href="/scss/style.min.59c5eb617b2b83358d0baf163162325d5249a2be44239b430beb29a87c1ddbe4.css"><meta property='og:title' content="记一次抓包斗鱼视频并下载">
+<meta property='og:description' content="打开一个目标（斗鱼）视频的网页，在当前页面进入开发者工具的&quot;Network&quot;。 点击监听按钮旁边的搜索按钮调出左边的搜索界面。\n清零\r先关闭监听状态，清除抓到的数据，再开启监听。\n抓包\r刷新网页，等待网页加载完毕后关闭监听状态。\n搜索\r来到左边的搜索界面，搜索 “m3u8” 。\n分析\r从得到的搜索结果来看， 前11项为视频片段（.ts文件）的请求， 第12项为m3u8的请求，这个文件相当于视频片段（.ts文件）清单 第13项为一个post获取m3u8地址的请求，如图所见。 得到返回的json文本\n{\r&quot;error&quot;:0,\r&quot;data&quot;:{\r&quot;timestamp&quot;:7200,\r&quot;thumb_video&quot;:{\r&quot;high&quot;:{\r&quot;url&quot;:&quot;https://play-tx-recpub.douyucdn2.cn/wsd-tx-rec-pub/record/HLS/live-288016rlols5_2010/288016rlols5-2010-1610276828.m3u8?tlink=6022fbcd&amp;tplay=6023886d&amp;exper=0&amp;nlimit=5&amp;us=afa201da74fcc295d4ef528c21121501&amp;sign=5509ebfd9ab8f4a82b545e3af3048bf5&amp;u=121610897&amp;d=afa201da74fcc295d4ef528c21121501&amp;ct=web&amp;vid=18250951&amp;pt=2&amp;cdn=tx&quot;\r},\r&quot;normal&quot;:{\r&quot;url&quot;:&quot;https://play-tx-recpub.douyucdn2.cn/wsd-tx-rec-pub/record/HLS/live-288016rlols5_1510/288016rlols5-1510-1610276859.m3u8?tlink=6022fbcd&amp;tplay=6023886d&amp;exper=0&amp;nlimit=5&amp;us=afa201da74fcc295d4ef528c21121501&amp;sign=81bfb94aae7731f1881a963636617a13&amp;u=121610897&amp;d=afa201da74fcc295d4ef528c21121501&amp;ct=web&amp;vid=18250951&amp;pt=2&amp;cdn=tx&quot;\r},\r&quot;super&quot;:{\r&quot;url&quot;:&quot;https://play-tx-recpub.douyucdn2.cn/wsd-tx-rec-pub/record/HLS/live-288016rlols5_3980/288016rlols5-3980-1610276828.m3u8?tlink=6022fbcd&amp;tplay=6023886d&amp;exper=0&amp;nlimit=5&amp;us=afa201da74fcc295d4ef528c21121501&amp;sign=bf74dcb48a1644b287760e57d5625057&amp;u=121610897&amp;d=afa201da74fcc295d4ef528c21121501&amp;ct=web&amp;vid=18250951&amp;pt=2&amp;cdn=tx&quot;\r}\r},\r&quot;p2pmeta&quot;:{\r&quot;p2p&quot;:0\r}\r}}\rhigh 可能指高清 normal 可能指超清 super 可能指原画\n下载\rhttps://play-tx-recpub.douyucdn2.cn/wsd-tx-rec-pub/record/HLS/live-288016rlols5_3980/288016rlols5-3980-1610276828.m3u8?tlink=6022fbcd&amp;tplay=6023886d&amp;exper=0&amp;nlimit=5&amp;us=afa201da74fcc295d4ef528c21121501&amp;sign=bf74dcb48a1644b287760e57d5625057&amp;u=121610897&amp;d=afa201da74fcc295d4ef528c21121501&amp;ct=web&amp;vid=18250951&amp;pt=2&amp;cdn=tx\r这里就用super的url放入m3u8工具中下载，如图 最后\r大功告成！！ m3u8下载工具：imcry.lanzouw.com/icnMrlizpdc\n">
+<meta property='og:url' content='https://example.org/post/139/'>
+<meta property='og:site_name' content='瞎几把扯'>
+<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:published_time' content='2021-02-10T03:44:00&#43;08:00'/><meta property='article:modified_time' content='2021-02-10T03:44:00&#43;08:00'/>
+<meta name="twitter:title" content="记一次抓包斗鱼视频并下载">
+<meta name="twitter:description" content="打开一个目标（斗鱼）视频的网页，在当前页面进入开发者工具的&quot;Network&quot;。 点击监听按钮旁边的搜索按钮调出左边的搜索界面。\n清零\r先关闭监听状态，清除抓到的数据，再开启监听。\n抓包\r刷新网页，等待网页加载完毕后关闭监听状态。\n搜索\r来到左边的搜索界面，搜索 “m3u8” 。\n分析\r从得到的搜索结果来看， 前11项为视频片段（.ts文件）的请求， 第12项为m3u8的请求，这个文件相当于视频片段（.ts文件）清单 第13项为一个post获取m3u8地址的请求，如图所见。 得到返回的json文本\n{\r&quot;error&quot;:0,\r&quot;data&quot;:{\r&quot;timestamp&quot;:7200,\r&quot;thumb_video&quot;:{\r&quot;high&quot;:{\r&quot;url&quot;:&quot;https://play-tx-recpub.douyucdn2.cn/wsd-tx-rec-pub/record/HLS/live-288016rlols5_2010/288016rlols5-2010-1610276828.m3u8?tlink=6022fbcd&amp;tplay=6023886d&amp;exper=0&amp;nlimit=5&amp;us=afa201da74fcc295d4ef528c21121501&amp;sign=5509ebfd9ab8f4a82b545e3af3048bf5&amp;u=121610897&amp;d=afa201da74fcc295d4ef528c21121501&amp;ct=web&amp;vid=18250951&amp;pt=2&amp;cdn=tx&quot;\r},\r&quot;normal&quot;:{\r&quot;url&quot;:&quot;https://play-tx-recpub.douyucdn2.cn/wsd-tx-rec-pub/record/HLS/live-288016rlols5_1510/288016rlols5-1510-1610276859.m3u8?tlink=6022fbcd&amp;tplay=6023886d&amp;exper=0&amp;nlimit=5&amp;us=afa201da74fcc295d4ef528c21121501&amp;sign=81bfb94aae7731f1881a963636617a13&amp;u=121610897&amp;d=afa201da74fcc295d4ef528c21121501&amp;ct=web&amp;vid=18250951&amp;pt=2&amp;cdn=tx&quot;\r},\r&quot;super&quot;:{\r&quot;url&quot;:&quot;https://play-tx-recpub.douyucdn2.cn/wsd-tx-rec-pub/record/HLS/live-288016rlols5_3980/288016rlols5-3980-1610276828.m3u8?tlink=6022fbcd&amp;tplay=6023886d&amp;exper=0&amp;nlimit=5&amp;us=afa201da74fcc295d4ef528c21121501&amp;sign=bf74dcb48a1644b287760e57d5625057&amp;u=121610897&amp;d=afa201da74fcc295d4ef528c21121501&amp;ct=web&amp;vid=18250951&amp;pt=2&amp;cdn=tx&quot;\r}\r},\r&quot;p2pmeta&quot;:{\r&quot;p2p&quot;:0\r}\r}}\rhigh 可能指高清 normal 可能指超清 super 可能指原画\n下载\rhttps://play-tx-recpub.douyucdn2.cn/wsd-tx-rec-pub/record/HLS/live-288016rlols5_3980/288016rlols5-3980-1610276828.m3u8?tlink=6022fbcd&amp;tplay=6023886d&amp;exper=0&amp;nlimit=5&amp;us=afa201da74fcc295d4ef528c21121501&amp;sign=bf74dcb48a1644b287760e57d5625057&amp;u=121610897&amp;d=afa201da74fcc295d4ef528c21121501&amp;ct=web&amp;vid=18250951&amp;pt=2&amp;cdn=tx\r这里就用super的url放入m3u8工具中下载，如图 最后\r大功告成！！ m3u8下载工具：imcry.lanzouw.com/icnMrlizpdc\n">
+    </head>
+    <body class="
+    article-page
+    ">
+    <script>
+        (function() {
+            const colorSchemeKey = 'StackColorScheme';
+            if(!localStorage.getItem(colorSchemeKey)){
+                localStorage.setItem(colorSchemeKey, "auto");
+            }
+        })();
+    </script><script>
+    (function() {
+        const colorSchemeKey = 'StackColorScheme';
+        const colorSchemeItem = localStorage.getItem(colorSchemeKey);
+        const supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches === true;
+
+        if (colorSchemeItem == 'dark' || colorSchemeItem === 'auto' && supportDarkMode) {
+            
+
+            document.documentElement.dataset.scheme = 'dark';
+        } else {
+            document.documentElement.dataset.scheme = 'light';
+        }
+    })();
+</script>
+<div class="container main-container flex on-phone--column compact"><aside class="sidebar left-sidebar sticky ">
+    <button class="hamburger hamburger--spin" type="button" id="toggle-menu" aria-label="">
+        <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+        </span>
+    </button>
+
+    <header>
+        
+        
+        <div class="site-meta">
+            <h1 class="site-name"><a href="/">瞎几把扯</a></h1>
+            <h2 class="site-description"></h2>
+        </div>
+    </header><ol class="menu" id="main-menu">
+        
+        
+        
+        <li >
+            <a href='/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <polyline points="5 12 3 12 12 3 21 12 19 12" />
+  <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+  <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+</svg>
+
+
+
+                
+                <span>主页</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/page/about/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="7" r="4" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+</svg>
+
+
+
+                
+                <span>About</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/page/archives/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <rect x="3" y="4" width="18" height="4" rx="2" />
+  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
+  <line x1="10" y1="12" x2="14" y2="12" />
+</svg>
+
+
+
+                
+                <span>Archives</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/page/search/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="10" cy="10" r="7" />
+  <line x1="21" y1="21" x2="15" y2="15" />
+</svg>
+
+
+
+                
+                <span>Search</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/page/links/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-link" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M10 14a3.5 3.5 0 0 0 5 0l4 -4a3.5 3.5 0 0 0 -5 -5l-.5 .5" />
+  <path d="M14 10a3.5 3.5 0 0 0 -5 0l-4 4a3.5 3.5 0 0 0 5 5l.5 -.5" />
+</svg>
+
+
+
+                
+                <span>Links</span>
+            </a>
+        </li>
+        
+        <li class="menu-bottom-section">
+            <ol class="menu">
+
+                
+                    <li id="dark-mode-toggle">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-left" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="8" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-right" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="16" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <span></span>
+                    </li>
+                
+            </ol>
+        </li>
+    </ol>
+</aside>
+
+    
+
+            <main class="main full-width">
+    <article class="main-article">
+    <header class="article-header">
+
+    <div class="article-details">
+    
+    <header class="article-category">
+        
+            
+            
+            
+            <a href="/categories/%E5%BA%94%E7%94%A8%E6%8E%A8%E8%8D%90/" style="background-color: hsl(330, 60%, 84%); color: hsl(330, 60%, 15%);">
+                应用推荐
+            </a>
+        
+            
+            
+            
+            <a href="/categories/%E5%85%B6%E4%BB%96%E8%B5%84%E6%BA%90/" style="background-color: hsl(275, 60%, 84%); color: hsl(275, 60%, 15%);">
+                其他资源
+            </a>
+        
+    </header>
+    
+
+    <div class="article-title-wrapper">
+        <h2 class="article-title">
+            <a href="/post/139/">记一次抓包斗鱼视频并下载</a>
+        </h2>
+    
+        
+    </div>
+
+    
+    
+    
+    
+    
+    
+    
+    <footer class="article-meta">
+        
+            <div class="inline-meta">
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
+  <circle cx="18" cy="18" r="4" />
+  <path d="M15 3v4" />
+  <path d="M7 3v4" />
+  <path d="M3 11h16" />
+  <path d="M18 16.496v1.504l1 1" />
+</svg>
+                    <time class="article-time--published" datetime='2021-02-10T03:44:00&#43;08:00'>Wednesday, February 10, 2021</time>
+                
+
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <polyline points="12 7 12 12 15 15" />
+</svg>
+
+
+
+                    <time class="article-time--reading">
+                        
+                    </time>
+                
+            </div>
+        
+
+        
+
+        
+    </footer>
+    
+</div>
+
+</header>
+
+    
+
+    <section class="article-content">
+    
+    
+    <p>打开一个目标（斗鱼）视频的网页，在当前页面<strong>进入开发者工具的&quot;Network&quot;</strong>。
+点击监听按钮旁边的搜索按钮调出左边的搜索界面。</p>
+<h2 id="清零">清零
+</h2><p>先关闭监听状态，清除抓到的数据，再开启监听。</p>
+<h2 id="抓包">抓包
+</h2><p>刷新网页，等待网页加载完毕后关闭监听状态。</p>
+<h2 id="搜索">搜索
+</h2><p>来到左边的搜索界面，搜索 “m3u8” 。</p>
+<h2 id="分析">分析
+</h2><p>从得到的搜索结果来看，
+前11项为视频片段（.ts文件）的请求，
+第12项为m3u8的请求，这个文件相当于视频片段（.ts文件）清单
+第13项为一个post获取m3u8地址的请求，如图所见。
+<img alt="01.webp" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://www.imcry.vip/usr/uploads/2021/07/1364919434.webp"></p>
+<p>得到返回的json文本</p>
+<pre><code>{
+&quot;error&quot;:0,
+&quot;data&quot;:{
+    &quot;timestamp&quot;:7200,
+    &quot;thumb_video&quot;:{
+        &quot;high&quot;:{
+            &quot;url&quot;:&quot;https://play-tx-recpub.douyucdn2.cn/wsd-tx-rec-pub/record/HLS/live-288016rlols5_2010/288016rlols5-2010-1610276828.m3u8?tlink=6022fbcd&amp;tplay=6023886d&amp;exper=0&amp;nlimit=5&amp;us=afa201da74fcc295d4ef528c21121501&amp;sign=5509ebfd9ab8f4a82b545e3af3048bf5&amp;u=121610897&amp;d=afa201da74fcc295d4ef528c21121501&amp;ct=web&amp;vid=18250951&amp;pt=2&amp;cdn=tx&quot;
+        },
+        &quot;normal&quot;:{
+            &quot;url&quot;:&quot;https://play-tx-recpub.douyucdn2.cn/wsd-tx-rec-pub/record/HLS/live-288016rlols5_1510/288016rlols5-1510-1610276859.m3u8?tlink=6022fbcd&amp;tplay=6023886d&amp;exper=0&amp;nlimit=5&amp;us=afa201da74fcc295d4ef528c21121501&amp;sign=81bfb94aae7731f1881a963636617a13&amp;u=121610897&amp;d=afa201da74fcc295d4ef528c21121501&amp;ct=web&amp;vid=18250951&amp;pt=2&amp;cdn=tx&quot;
+        },
+        &quot;super&quot;:{
+            &quot;url&quot;:&quot;https://play-tx-recpub.douyucdn2.cn/wsd-tx-rec-pub/record/HLS/live-288016rlols5_3980/288016rlols5-3980-1610276828.m3u8?tlink=6022fbcd&amp;tplay=6023886d&amp;exper=0&amp;nlimit=5&amp;us=afa201da74fcc295d4ef528c21121501&amp;sign=bf74dcb48a1644b287760e57d5625057&amp;u=121610897&amp;d=afa201da74fcc295d4ef528c21121501&amp;ct=web&amp;vid=18250951&amp;pt=2&amp;cdn=tx&quot;
+        }
+    },
+    &quot;p2pmeta&quot;:{
+        &quot;p2p&quot;:0
+    }
+}}
+</code></pre>
+<p><strong>high</strong>   可能指高清
+<strong>normal</strong> 可能指超清
+<strong>super</strong>  可能指原画</p>
+<h2 id="下载">下载
+</h2><pre><code>https://play-tx-recpub.douyucdn2.cn/wsd-tx-rec-pub/record/HLS/live-288016rlols5_3980/288016rlols5-3980-1610276828.m3u8?tlink=6022fbcd&amp;tplay=6023886d&amp;exper=0&amp;nlimit=5&amp;us=afa201da74fcc295d4ef528c21121501&amp;sign=bf74dcb48a1644b287760e57d5625057&amp;u=121610897&amp;d=afa201da74fcc295d4ef528c21121501&amp;ct=web&amp;vid=18250951&amp;pt=2&amp;cdn=tx
+</code></pre>
+<p>这里就用<strong>super</strong>的url放入m3u8工具中下载，如图
+<img alt="02.webp" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://www.imcry.vip/usr/uploads/2021/07/1327584397.webp"></p>
+<h2 id="最后">最后
+</h2><p>大功告成！！
+m3u8下载工具：<a class="link" href="https://imcry.lanzouw.com/icnMrlizpdc"  target="_blank" rel="noopener"
+    >imcry.lanzouw.com/icnMrlizpdc</a></p>
+
+</section>
+
+
+    <footer class="article-meta article-footer">
+    
+
+    </footer>
+
+
+    
+</article>
+
+    
+
+    
+
+     
+    
+        
+
+        <div class="disqus-container">
+    
+</div>
+
+<style>
+    .disqus-container {
+        background-color: var(--card-background);
+        border-radius: var(--card-border-radius);
+        box-shadow: var(--shadow-l1);
+        padding: var(--card-padding);
+    }
+</style>
+
+<script>
+    window.addEventListener('onColorSchemeChange', (e) => {
+        if (typeof DISQUS == 'object') {
+            DISQUS.reset({
+                reload: true
+            });
+        }
+    })
+</script>
+
+    
+
+    <footer class="site-footer">
+    <section class="copyright">
+        &copy; 
+        
+        2026 瞎几把扯
+    </section>
+    
+    <section class="powerby">
+         <br />
+        
+    </section>
+</footer>
+
+
+    
+
+
+
+<script type="module">
+    import gallery from '\/ts\/gallery.js';
+
+    const articleContent = document.querySelector('.article-content');
+    const shouldLoad = articleContent && (articleContent.querySelectorAll('figure').length > 0 || articleContent.querySelectorAll('img.gallery-image').length > 0);
+    
+    if (shouldLoad) {
+        gallery(articleContent);
+
+        const PhotoSwipeLightbox = (await import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe-lightbox.esm.min.js")).default;
+        const styleHref = "https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.css";
+
+        const styleTag = document.createElement('link');
+        styleTag.rel = 'stylesheet';
+        styleTag.href = styleHref;
+        document.head.appendChild(styleTag);
+
+        const lightbox = new PhotoSwipeLightbox({
+            gallerySelector: '.article-content',
+            childSelector: 'figure a.image-link',
+            pswpModule: () => import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.esm.min.js")
+        });
+        lightbox.init();
+    }
+</script>
+
+    
+
+            </main>
+        </div>
+        
+<script type="text/javascript" src="/ts/main.d00997a2f4a6ce525f496da0c3ae6ad392b0468b8a9024f23309fdfc75c67a35.js" defer></script>
+
+
+    </body>
+</html>

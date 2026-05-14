@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="zh-cn" dir="ltr">
+    <head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content=" 绘制好的轴线图(dxf格式) depthmapx 0.6.0 *本文将以某村庄为例 相关下载\r轴线模型：https://imcry.lanzouw.com/ilaBc0yljzid\n新建图层\r打开软件，点击左上角菜单 File-&gt;New 来新建一个新的工程文件 接着点击软件菜单栏 Map-&gt;Import 来载入已经绘制好了的轴线图 点击菜单栏 Map→Convert Drawing Map，在弹出的对话框中的New Map Type中选择Axial Map，点击OK可以看到新生成了一个新的轴线图。 轴线图计算分析\r在菜单栏处点击Tools→Axial/Convex/Pesh→Run Graph Analysis，在弹出的对话框中设置参数如下：\nRadius：拓扑半径的设定，输入时不同数字间用英文的逗号分隔开。表示在计算时，以某一个元素为中心进行空间映射，分别以“全系统、半径为3….”进行计算。 其中下面三个方框选项：表示保留计算过程中的中间步骤 第四个方框选项：表示对计算结果进行权重设定，即对计算结果的一种修正。只有将其选中，下面的Weight by处才能进行设定，此处选择Line Length作为权重。 设置完毕后回车，得到结果 ">
+<title>空间句法：第一次轴线模型分析</title>
+
+
+<link rel="canonical" href="https://example.org/post/277/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
+
+
+<link rel="stylesheet" href="/scss/style.min.59c5eb617b2b83358d0baf163162325d5249a2be44239b430beb29a87c1ddbe4.css"><meta property='og:title' content="空间句法：第一次轴线模型分析">
+<meta property='og:description' content=" 绘制好的轴线图(dxf格式) depthmapx 0.6.0 *本文将以某村庄为例 相关下载\r轴线模型：https://imcry.lanzouw.com/ilaBc0yljzid\n新建图层\r打开软件，点击左上角菜单 File-&gt;New 来新建一个新的工程文件 接着点击软件菜单栏 Map-&gt;Import 来载入已经绘制好了的轴线图 点击菜单栏 Map→Convert Drawing Map，在弹出的对话框中的New Map Type中选择Axial Map，点击OK可以看到新生成了一个新的轴线图。 轴线图计算分析\r在菜单栏处点击Tools→Axial/Convex/Pesh→Run Graph Analysis，在弹出的对话框中设置参数如下：\nRadius：拓扑半径的设定，输入时不同数字间用英文的逗号分隔开。表示在计算时，以某一个元素为中心进行空间映射，分别以“全系统、半径为3….”进行计算。 其中下面三个方框选项：表示保留计算过程中的中间步骤 第四个方框选项：表示对计算结果进行权重设定，即对计算结果的一种修正。只有将其选中，下面的Weight by处才能进行设定，此处选择Line Length作为权重。 设置完毕后回车，得到结果 ">
+<meta property='og:url' content='https://example.org/post/277/'>
+<meta property='og:site_name' content='瞎几把扯'>
+<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='空间句法' /><meta property='article:tag' content='depthmap' /><meta property='article:tag' content='轴线图' /><meta property='article:published_time' content='2023-06-08T11:15:00&#43;08:00'/><meta property='article:modified_time' content='2023-06-08T11:15:00&#43;08:00'/>
+<meta name="twitter:title" content="空间句法：第一次轴线模型分析">
+<meta name="twitter:description" content=" 绘制好的轴线图(dxf格式) depthmapx 0.6.0 *本文将以某村庄为例 相关下载\r轴线模型：https://imcry.lanzouw.com/ilaBc0yljzid\n新建图层\r打开软件，点击左上角菜单 File-&gt;New 来新建一个新的工程文件 接着点击软件菜单栏 Map-&gt;Import 来载入已经绘制好了的轴线图 点击菜单栏 Map→Convert Drawing Map，在弹出的对话框中的New Map Type中选择Axial Map，点击OK可以看到新生成了一个新的轴线图。 轴线图计算分析\r在菜单栏处点击Tools→Axial/Convex/Pesh→Run Graph Analysis，在弹出的对话框中设置参数如下：\nRadius：拓扑半径的设定，输入时不同数字间用英文的逗号分隔开。表示在计算时，以某一个元素为中心进行空间映射，分别以“全系统、半径为3….”进行计算。 其中下面三个方框选项：表示保留计算过程中的中间步骤 第四个方框选项：表示对计算结果进行权重设定，即对计算结果的一种修正。只有将其选中，下面的Weight by处才能进行设定，此处选择Line Length作为权重。 设置完毕后回车，得到结果 ">
+    </head>
+    <body class="
+    article-page
+    ">
+    <script>
+        (function() {
+            const colorSchemeKey = 'StackColorScheme';
+            if(!localStorage.getItem(colorSchemeKey)){
+                localStorage.setItem(colorSchemeKey, "auto");
+            }
+        })();
+    </script><script>
+    (function() {
+        const colorSchemeKey = 'StackColorScheme';
+        const colorSchemeItem = localStorage.getItem(colorSchemeKey);
+        const supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches === true;
+
+        if (colorSchemeItem == 'dark' || colorSchemeItem === 'auto' && supportDarkMode) {
+            
+
+            document.documentElement.dataset.scheme = 'dark';
+        } else {
+            document.documentElement.dataset.scheme = 'light';
+        }
+    })();
+</script>
+<div class="container main-container flex on-phone--column compact"><aside class="sidebar left-sidebar sticky ">
+    <button class="hamburger hamburger--spin" type="button" id="toggle-menu" aria-label="">
+        <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+        </span>
+    </button>
+
+    <header>
+        
+        
+        <div class="site-meta">
+            <h1 class="site-name"><a href="/">瞎几把扯</a></h1>
+            <h2 class="site-description"></h2>
+        </div>
+    </header><ol class="menu" id="main-menu">
+        
+        
+        
+        <li >
+            <a href='/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <polyline points="5 12 3 12 12 3 21 12 19 12" />
+  <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+  <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+</svg>
+
+
+
+                
+                <span>主页</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/page/about/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="7" r="4" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+</svg>
+
+
+
+                
+                <span>About</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/page/archives/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <rect x="3" y="4" width="18" height="4" rx="2" />
+  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
+  <line x1="10" y1="12" x2="14" y2="12" />
+</svg>
+
+
+
+                
+                <span>Archives</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/page/search/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="10" cy="10" r="7" />
+  <line x1="21" y1="21" x2="15" y2="15" />
+</svg>
+
+
+
+                
+                <span>Search</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/page/links/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-link" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M10 14a3.5 3.5 0 0 0 5 0l4 -4a3.5 3.5 0 0 0 -5 -5l-.5 .5" />
+  <path d="M14 10a3.5 3.5 0 0 0 -5 0l-4 4a3.5 3.5 0 0 0 5 5l.5 -.5" />
+</svg>
+
+
+
+                
+                <span>Links</span>
+            </a>
+        </li>
+        
+        <li class="menu-bottom-section">
+            <ol class="menu">
+
+                
+                    <li id="dark-mode-toggle">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-left" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="8" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-right" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="16" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <span></span>
+                    </li>
+                
+            </ol>
+        </li>
+    </ol>
+</aside>
+
+    
+
+            <main class="main full-width">
+    <article class="main-article">
+    <header class="article-header">
+
+    <div class="article-details">
+    
+    <header class="article-category">
+        
+            
+            
+            
+            <a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/" style="background-color: hsl(237, 60%, 84%); color: hsl(237, 60%, 15%);">
+                学习笔记
+            </a>
+        
+    </header>
+    
+
+    <div class="article-title-wrapper">
+        <h2 class="article-title">
+            <a href="/post/277/">空间句法：第一次轴线模型分析</a>
+        </h2>
+    
+        
+    </div>
+
+    
+    
+    
+    
+    
+    
+    
+    <footer class="article-meta">
+        
+            <div class="inline-meta">
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
+  <circle cx="18" cy="18" r="4" />
+  <path d="M15 3v4" />
+  <path d="M7 3v4" />
+  <path d="M3 11h16" />
+  <path d="M18 16.496v1.504l1 1" />
+</svg>
+                    <time class="article-time--published" datetime='2023-06-08T11:15:00&#43;08:00'>Thursday, June 8, 2023</time>
+                
+
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <polyline points="12 7 12 12 15 15" />
+</svg>
+
+
+
+                    <time class="article-time--reading">
+                        
+                    </time>
+                
+            </div>
+        
+
+        
+
+        
+    </footer>
+    
+</div>
+
+</header>
+
+    
+
+    <section class="article-content">
+    
+    
+    <ol>
+<li>绘制好的轴线图(dxf格式)</li>
+<li>depthmapx 0.6.0
+*本文将以某村庄为例</li>
+</ol>
+<h2 id="相关下载">相关下载
+</h2><p>轴线模型：https://imcry.lanzouw.com/ilaBc0yljzid</p>
+<h2 id="新建图层">新建图层
+</h2><p>打开软件，点击左上角菜单 <code>File-&gt;New</code> 来新建一个新的工程文件
+接着点击软件菜单栏 <code>Map-&gt;Import</code>  来载入已经绘制好了的轴线图
+<img alt="t1" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://www.imcry.vip/usr/uploads/2023/06/309244939.png"></p>
+<p>点击菜单栏 <code>Map→Convert Drawing Map</code>，在弹出的对话框中的<code>New Map Type</code>中选择<code>Axial Map</code>，点击OK可以看到新生成了一个新的轴线图。
+<img alt="t2" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://www.imcry.vip/usr/uploads/2023/06/815686321.png"></p>
+<h2 id="轴线图计算分析">轴线图计算分析
+</h2><p>在菜单栏处点击<code>Tools→Axial/Convex/Pesh→Run Graph Analysis</code>，在弹出的对话框中设置参数如下：</p>
+<ul>
+<li>Radius：拓扑半径的设定，输入时不同数字间用英文的逗号分隔开。表示在计算时，以某一个元素为中心进行空间映射，分别以“全系统、半径为3….”进行计算。</li>
+<li>其中下面三个方框选项：表示保留计算过程中的中间步骤</li>
+<li>第四个方框选项：表示对计算结果进行权重设定，即对计算结果的一种修正。只有将其选中，下面的<code>Weight by</code>处才能进行设定，此处选择<code>Line Length</code>作为权重。
+<img alt="t3" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://www.imcry.vip/usr/uploads/2023/06/2734844508.png"></li>
+</ul>
+<p>设置完毕后回车，得到结果
+<img alt="t4" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://www.imcry.vip/usr/uploads/2023/06/3689437296.png"></p>
+<p>此时，先不要急于分析结果，先将左侧的参数切换到<code>Node Count</code>，如果此时出现的是绿色线，就表示模型没有错误，可以进行下一步分析。如若显示的是一片红色线中间夹杂着几条蓝色线，就说明模型中轴线有断开的地方，将其重新修正之后再进行之前的分析。
+<img alt="t5" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://www.imcry.vip/usr/uploads/2023/06/2266019812.png"></p>
+<ul>
+<li>检查无误后，将参数重新切换到Integration[HH]。</li>
+<li>整合度高的轴线以红色显示，整合度低的轴线以蓝色显示。</li>
+<li>整合度高就表示该原色的可达性高。</li>
+<li>城市中那些整合度高的道路一般都是城市中的主要道路，分布些城市的重要功能。</li>
+<li>整合度高的道路集中的地方也就是整合度核心，一般都是城市的中心区域。</li>
+<li>对比一个城市不同时间的整合度核心，也就可以得到这个城市的发展主线。</li>
+</ul>
+<h2 id="查看选择度">查看选择度
+</h2><ul>
+<li>将左侧的参数切换到<code>Choice</code>上得到的就是该元素的选择度；</li>
+<li>将左侧的参数切换到<code>Choice[Norm]</code>上得到的也是该元素的选择度，是对<code>Choice</code>修正之后的结果；</li>
+<li>选择度表示的是一个元素被选择的潜力，在城市道路中，选择度越高的道路代表吸引穿越交通的潜力越高。
+<img alt="t6" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://www.imcry.vip/usr/uploads/2023/06/1065154915.png"></li>
+</ul>
+<h2 id="查看全局深度">查看全局深度
+</h2><ul>
+<li>将左侧的参数切换到<code>Total Depth</code>上得到的就是该元素的全局深度；</li>
+<li>全局深度表示的是一个元素被到达的潜力，在城市道路中，全局深度越高代表吸引到达交通的潜力越低。
+<img alt="t7" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="https://www.imcry.vip/usr/uploads/2023/06/2002078523.png"></li>
+</ul>
+
+</section>
+
+
+    <footer class="article-meta article-footer">
+    
+    <section class="article-tags">
+        
+            <a href="/tags/%E7%A9%BA%E9%97%B4%E5%8F%A5%E6%B3%95/">空间句法</a>
+        
+            <a href="/tags/depthmap/">Depthmap</a>
+        
+            <a href="/tags/%E8%BD%B4%E7%BA%BF%E5%9B%BE/">轴线图</a>
+        
+    </section>
+
+
+    </footer>
+
+
+    
+</article>
+
+    
+
+    
+
+     
+    
+        
+
+        <div class="disqus-container">
+    
+</div>
+
+<style>
+    .disqus-container {
+        background-color: var(--card-background);
+        border-radius: var(--card-border-radius);
+        box-shadow: var(--shadow-l1);
+        padding: var(--card-padding);
+    }
+</style>
+
+<script>
+    window.addEventListener('onColorSchemeChange', (e) => {
+        if (typeof DISQUS == 'object') {
+            DISQUS.reset({
+                reload: true
+            });
+        }
+    })
+</script>
+
+    
+
+    <footer class="site-footer">
+    <section class="copyright">
+        &copy; 
+        
+        2026 瞎几把扯
+    </section>
+    
+    <section class="powerby">
+         <br />
+        
+    </section>
+</footer>
+
+
+    
+
+
+
+<script type="module">
+    import gallery from '\/ts\/gallery.js';
+
+    const articleContent = document.querySelector('.article-content');
+    const shouldLoad = articleContent && (articleContent.querySelectorAll('figure').length > 0 || articleContent.querySelectorAll('img.gallery-image').length > 0);
+    
+    if (shouldLoad) {
+        gallery(articleContent);
+
+        const PhotoSwipeLightbox = (await import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe-lightbox.esm.min.js")).default;
+        const styleHref = "https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.css";
+
+        const styleTag = document.createElement('link');
+        styleTag.rel = 'stylesheet';
+        styleTag.href = styleHref;
+        document.head.appendChild(styleTag);
+
+        const lightbox = new PhotoSwipeLightbox({
+            gallerySelector: '.article-content',
+            childSelector: 'figure a.image-link',
+            pswpModule: () => import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.esm.min.js")
+        });
+        lightbox.init();
+    }
+</script>
+
+    
+
+            </main>
+        </div>
+        
+<script type="text/javascript" src="/ts/main.d00997a2f4a6ce525f496da0c3ae6ad392b0468b8a9024f23309fdfc75c67a35.js" defer></script>
+
+
+    </body>
+</html>

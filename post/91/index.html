@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="zh-cn" dir="ltr">
+    <head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="打开 设置-Windows功能 开启Hyper-V功能。 ![Windows功能][1] 这里我将使用Centos 7.8系统进行安装演示 系统下载地址：[http://mirrors.aliyun.com/centos/7.8.2003/isos/x86_64/CentOS-7-x86_64-DVD-2003.iso][2]\n启动Hyper-V\r在开始菜单里打开Hyper-V ![Hyper-V][3]\n进入新建虚拟机向导\r点击侧边栏中的 新建-虚拟机 ![02.webp][4]\n进行虚拟机名称和安装位置的设置 ![03.webp][5]\n指定代数默认选择第一代 ![04.webp][6]\n分配内存可以勾选动态内存，系统会自动给虚拟机分配内存 ![05.webp][7]\n配置网络选择Default Switch ![06.webp][8]\n选择创建虚拟硬盘，硬盘的大小可根据需要设置，我比较喜欢调成20GB ![07.webp][9]\n选择从可启动的CD/DVD-ROM安装操作系统，再选择映像文件，填写下载的 Centos 7.8 iso文件 ![08.webp][10]\n最后检查下虚拟机配置，点击完成 ![09.webp][11]\n安装系统前的准备\rHyper-V主界面中间有个虚拟机的列表，选中刚才创建的虚拟机并右键单击，点击连接 ![10.webp][12]\n点击启动 ![11.webp][13]\n点击虚拟机界面，用键盘的上下方向键（↑ ↓）进行操作 如图，基本全白的文字代表已被选中，这里要选择Install CentOS，回车，稍等片刻 ![12.webp][14]\n安装Centos系统##\r进入安装页面的第一件事情就是选择语言，中文简体，你懂的 ![13.webp][15]\n点击网络和主机名 ![14.webp][16]\n打开右上角的开关，记住虚拟机的IP地址，方便后续操作 ![14.5.webp][17]\n点击安装位置 ![15.webp][18]\n直接点击完成（走个过场） ![16.webp][19]\n点击开始安装 ![17.webp][20]\n从界面中可以观察到系统已经在进行安装操作了，安装的同时可以设置密码和创建用户 ![18.webp][21]\n几分钟后提示安装完成，点击重启 ![19.webp][22]\nSSH连接虚拟机\r这里我用的是宝塔远程连接工具， 服务器IP填虚拟机的内网地址，如果没有创建用户的话用户名就填root，密码如果没设置留空即可 连接成功，如图 ![20.webp][23]\n复制宝塔面板的安装命令\nyum install -y wget &amp;&amp; wget -O install.sh http://download.bt.cn/install/install_6.0.sh &amp;&amp; sh install.sh\r在SSH界面中单击右键（粘贴的操作），回车\n">
+<title>使用Windows自带的虚拟机：Hyper-V</title>
+
+
+<link rel="canonical" href="https://example.org/post/91/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
+
+
+<link rel="stylesheet" href="/scss/style.min.59c5eb617b2b83358d0baf163162325d5249a2be44239b430beb29a87c1ddbe4.css"><meta property='og:title' content="使用Windows自带的虚拟机：Hyper-V">
+<meta property='og:description' content="打开 设置-Windows功能 开启Hyper-V功能。 ![Windows功能][1] 这里我将使用Centos 7.8系统进行安装演示 系统下载地址：[http://mirrors.aliyun.com/centos/7.8.2003/isos/x86_64/CentOS-7-x86_64-DVD-2003.iso][2]\n启动Hyper-V\r在开始菜单里打开Hyper-V ![Hyper-V][3]\n进入新建虚拟机向导\r点击侧边栏中的 新建-虚拟机 ![02.webp][4]\n进行虚拟机名称和安装位置的设置 ![03.webp][5]\n指定代数默认选择第一代 ![04.webp][6]\n分配内存可以勾选动态内存，系统会自动给虚拟机分配内存 ![05.webp][7]\n配置网络选择Default Switch ![06.webp][8]\n选择创建虚拟硬盘，硬盘的大小可根据需要设置，我比较喜欢调成20GB ![07.webp][9]\n选择从可启动的CD/DVD-ROM安装操作系统，再选择映像文件，填写下载的 Centos 7.8 iso文件 ![08.webp][10]\n最后检查下虚拟机配置，点击完成 ![09.webp][11]\n安装系统前的准备\rHyper-V主界面中间有个虚拟机的列表，选中刚才创建的虚拟机并右键单击，点击连接 ![10.webp][12]\n点击启动 ![11.webp][13]\n点击虚拟机界面，用键盘的上下方向键（↑ ↓）进行操作 如图，基本全白的文字代表已被选中，这里要选择Install CentOS，回车，稍等片刻 ![12.webp][14]\n安装Centos系统##\r进入安装页面的第一件事情就是选择语言，中文简体，你懂的 ![13.webp][15]\n点击网络和主机名 ![14.webp][16]\n打开右上角的开关，记住虚拟机的IP地址，方便后续操作 ![14.5.webp][17]\n点击安装位置 ![15.webp][18]\n直接点击完成（走个过场） ![16.webp][19]\n点击开始安装 ![17.webp][20]\n从界面中可以观察到系统已经在进行安装操作了，安装的同时可以设置密码和创建用户 ![18.webp][21]\n几分钟后提示安装完成，点击重启 ![19.webp][22]\nSSH连接虚拟机\r这里我用的是宝塔远程连接工具， 服务器IP填虚拟机的内网地址，如果没有创建用户的话用户名就填root，密码如果没设置留空即可 连接成功，如图 ![20.webp][23]\n复制宝塔面板的安装命令\nyum install -y wget &amp;&amp; wget -O install.sh http://download.bt.cn/install/install_6.0.sh &amp;&amp; sh install.sh\r在SSH界面中单击右键（粘贴的操作），回车\n">
+<meta property='og:url' content='https://example.org/post/91/'>
+<meta property='og:site_name' content='瞎几把扯'>
+<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='windows' /><meta property='article:published_time' content='2020-07-10T18:43:00&#43;08:00'/><meta property='article:modified_time' content='2020-07-10T18:43:00&#43;08:00'/>
+<meta name="twitter:title" content="使用Windows自带的虚拟机：Hyper-V">
+<meta name="twitter:description" content="打开 设置-Windows功能 开启Hyper-V功能。 ![Windows功能][1] 这里我将使用Centos 7.8系统进行安装演示 系统下载地址：[http://mirrors.aliyun.com/centos/7.8.2003/isos/x86_64/CentOS-7-x86_64-DVD-2003.iso][2]\n启动Hyper-V\r在开始菜单里打开Hyper-V ![Hyper-V][3]\n进入新建虚拟机向导\r点击侧边栏中的 新建-虚拟机 ![02.webp][4]\n进行虚拟机名称和安装位置的设置 ![03.webp][5]\n指定代数默认选择第一代 ![04.webp][6]\n分配内存可以勾选动态内存，系统会自动给虚拟机分配内存 ![05.webp][7]\n配置网络选择Default Switch ![06.webp][8]\n选择创建虚拟硬盘，硬盘的大小可根据需要设置，我比较喜欢调成20GB ![07.webp][9]\n选择从可启动的CD/DVD-ROM安装操作系统，再选择映像文件，填写下载的 Centos 7.8 iso文件 ![08.webp][10]\n最后检查下虚拟机配置，点击完成 ![09.webp][11]\n安装系统前的准备\rHyper-V主界面中间有个虚拟机的列表，选中刚才创建的虚拟机并右键单击，点击连接 ![10.webp][12]\n点击启动 ![11.webp][13]\n点击虚拟机界面，用键盘的上下方向键（↑ ↓）进行操作 如图，基本全白的文字代表已被选中，这里要选择Install CentOS，回车，稍等片刻 ![12.webp][14]\n安装Centos系统##\r进入安装页面的第一件事情就是选择语言，中文简体，你懂的 ![13.webp][15]\n点击网络和主机名 ![14.webp][16]\n打开右上角的开关，记住虚拟机的IP地址，方便后续操作 ![14.5.webp][17]\n点击安装位置 ![15.webp][18]\n直接点击完成（走个过场） ![16.webp][19]\n点击开始安装 ![17.webp][20]\n从界面中可以观察到系统已经在进行安装操作了，安装的同时可以设置密码和创建用户 ![18.webp][21]\n几分钟后提示安装完成，点击重启 ![19.webp][22]\nSSH连接虚拟机\r这里我用的是宝塔远程连接工具， 服务器IP填虚拟机的内网地址，如果没有创建用户的话用户名就填root，密码如果没设置留空即可 连接成功，如图 ![20.webp][23]\n复制宝塔面板的安装命令\nyum install -y wget &amp;&amp; wget -O install.sh http://download.bt.cn/install/install_6.0.sh &amp;&amp; sh install.sh\r在SSH界面中单击右键（粘贴的操作），回车\n">
+    </head>
+    <body class="
+    article-page
+    ">
+    <script>
+        (function() {
+            const colorSchemeKey = 'StackColorScheme';
+            if(!localStorage.getItem(colorSchemeKey)){
+                localStorage.setItem(colorSchemeKey, "auto");
+            }
+        })();
+    </script><script>
+    (function() {
+        const colorSchemeKey = 'StackColorScheme';
+        const colorSchemeItem = localStorage.getItem(colorSchemeKey);
+        const supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches === true;
+
+        if (colorSchemeItem == 'dark' || colorSchemeItem === 'auto' && supportDarkMode) {
+            
+
+            document.documentElement.dataset.scheme = 'dark';
+        } else {
+            document.documentElement.dataset.scheme = 'light';
+        }
+    })();
+</script>
+<div class="container main-container flex on-phone--column compact"><aside class="sidebar left-sidebar sticky ">
+    <button class="hamburger hamburger--spin" type="button" id="toggle-menu" aria-label="">
+        <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+        </span>
+    </button>
+
+    <header>
+        
+        
+        <div class="site-meta">
+            <h1 class="site-name"><a href="/">瞎几把扯</a></h1>
+            <h2 class="site-description"></h2>
+        </div>
+    </header><ol class="menu" id="main-menu">
+        
+        
+        
+        <li >
+            <a href='/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <polyline points="5 12 3 12 12 3 21 12 19 12" />
+  <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+  <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+</svg>
+
+
+
+                
+                <span>主页</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/page/about/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="7" r="4" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+</svg>
+
+
+
+                
+                <span>About</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/page/archives/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <rect x="3" y="4" width="18" height="4" rx="2" />
+  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
+  <line x1="10" y1="12" x2="14" y2="12" />
+</svg>
+
+
+
+                
+                <span>Archives</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/page/search/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="10" cy="10" r="7" />
+  <line x1="21" y1="21" x2="15" y2="15" />
+</svg>
+
+
+
+                
+                <span>Search</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/page/links/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-link" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M10 14a3.5 3.5 0 0 0 5 0l4 -4a3.5 3.5 0 0 0 -5 -5l-.5 .5" />
+  <path d="M14 10a3.5 3.5 0 0 0 -5 0l-4 4a3.5 3.5 0 0 0 5 5l.5 -.5" />
+</svg>
+
+
+
+                
+                <span>Links</span>
+            </a>
+        </li>
+        
+        <li class="menu-bottom-section">
+            <ol class="menu">
+
+                
+                    <li id="dark-mode-toggle">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-left" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="8" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-right" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="16" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <span></span>
+                    </li>
+                
+            </ol>
+        </li>
+    </ol>
+</aside>
+
+    
+
+            <main class="main full-width">
+    <article class="main-article">
+    <header class="article-header">
+
+    <div class="article-details">
+    
+    <header class="article-category">
+        
+            
+            
+            
+            <a href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/" style="background-color: hsl(237, 60%, 84%); color: hsl(237, 60%, 15%);">
+                学习笔记
+            </a>
+        
+    </header>
+    
+
+    <div class="article-title-wrapper">
+        <h2 class="article-title">
+            <a href="/post/91/">使用Windows自带的虚拟机：Hyper-V</a>
+        </h2>
+    
+        
+    </div>
+
+    
+    
+    
+    
+    
+    
+    
+    <footer class="article-meta">
+        
+            <div class="inline-meta">
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
+  <circle cx="18" cy="18" r="4" />
+  <path d="M15 3v4" />
+  <path d="M7 3v4" />
+  <path d="M3 11h16" />
+  <path d="M18 16.496v1.504l1 1" />
+</svg>
+                    <time class="article-time--published" datetime='2020-07-10T18:43:00&#43;08:00'>Friday, July 10, 2020</time>
+                
+
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <polyline points="12 7 12 12 15 15" />
+</svg>
+
+
+
+                    <time class="article-time--reading">
+                        
+                    </time>
+                
+            </div>
+        
+
+        
+
+        
+    </footer>
+    
+</div>
+
+</header>
+
+    
+
+    <section class="article-content">
+    
+    
+    <p>打开 设置-Windows功能 开启Hyper-V功能。
+![Windows功能][1]
+这里我将使用<strong>Centos 7.8</strong>系统进行安装演示
+系统下载地址：[http://mirrors.aliyun.com/centos/7.8.2003/isos/x86_64/CentOS-7-x86_64-DVD-2003.iso][2]</p>
+<h2 id="启动hyper-v">启动Hyper-V
+</h2><p>在<strong>开始菜单</strong>里打开Hyper-V
+![Hyper-V][3]</p>
+<h2 id="进入新建虚拟机向导">进入新建虚拟机向导
+</h2><p>点击侧边栏中的 <strong>新建-虚拟机</strong>
+![02.webp][4]</p>
+<p>进行虚拟机名称和安装位置的设置
+![03.webp][5]</p>
+<p>指定代数默认选择<strong>第一代</strong>
+![04.webp][6]</p>
+<p>分配内存可以勾选动态内存，系统会自动给虚拟机分配内存
+![05.webp][7]</p>
+<p>配置网络选择<strong>Default Switch</strong>
+![06.webp][8]</p>
+<p>选择<strong>创建虚拟硬盘</strong>，硬盘的大小可根据需要设置，我比较喜欢调成20GB
+![07.webp][9]</p>
+<p>选择<strong>从可启动的CD/DVD-ROM安装操作系统</strong>，再选择<strong>映像文件</strong>，填写下载的 <strong>Centos 7.8</strong> iso文件
+![08.webp][10]</p>
+<p>最后检查下虚拟机配置，点击完成
+![09.webp][11]</p>
+<h2 id="安装系统前的准备">安装系统前的准备
+</h2><p><strong>Hyper-V</strong>主界面中间有个虚拟机的列表，选中刚才创建的虚拟机并右键单击，点击<strong>连接</strong>
+![10.webp][12]</p>
+<p>点击<strong>启动</strong>
+![11.webp][13]</p>
+<p>点击虚拟机界面，用键盘的上下方向键（↑ ↓）进行操作
+如图，基本全白的文字代表已被选中，这里要选择<strong>Install CentOS</strong>，回车，稍等片刻
+![12.webp][14]</p>
+<h2 id="安装centos系统">安装Centos系统##
+</h2><p>进入安装页面的第一件事情就是选择语言，中文简体，你懂的
+![13.webp][15]</p>
+<p>点击<strong>网络和主机名</strong>
+![14.webp][16]</p>
+<p>打开右上角的开关，记住虚拟机的IP地址，方便后续操作
+![14.5.webp][17]</p>
+<p>点击<strong>安装位置</strong>
+![15.webp][18]</p>
+<p>直接点击完成（走个过场）
+![16.webp][19]</p>
+<p>点击开始安装
+![17.webp][20]</p>
+<p>从界面中可以观察到系统已经在进行安装操作了，安装的同时可以<strong>设置密码</strong>和<strong>创建用户</strong>
+![18.webp][21]</p>
+<p>几分钟后提示安装完成，点击<strong>重启</strong>
+![19.webp][22]</p>
+<h2 id="ssh连接虚拟机">SSH连接虚拟机
+</h2><p>这里我用的是宝塔远程连接工具，
+服务器IP填虚拟机的内网地址，如果没有创建用户的话用户名就填root，密码如果没设置留空即可
+连接成功，如图
+![20.webp][23]</p>
+<p>复制宝塔面板的安装命令</p>
+<pre><code>yum install -y wget &amp;&amp; wget -O install.sh http://download.bt.cn/install/install_6.0.sh &amp;&amp; sh install.sh
+</code></pre>
+<p>在SSH界面中单击右键（粘贴的操作），回车</p>
+<p>安装成功后提示如下图，
+Bt-Panel是面板地址（这里把原先那串IP替换成虚拟机的内网地址），
+username是宝塔用户名，
+password是宝塔密码
+![22.webp][26]</p>
+<h2 id="结束">结束
+</h2><p>后续的操作会更加有趣&hellip;&hellip;
+[1]: <a class="link" href="https://www.imcry.vip/usr/uploads/2021/07/916417444.webp"  target="_blank" rel="noopener"
+    >https://www.imcry.vip/usr/uploads/2021/07/916417444.webp</a>
+[2]: <a class="link" href="http://mirrors.aliyun.com/centos/7.8.2003/isos/x86_64/CentOS-7-x86_64-DVD-2003.iso"  target="_blank" rel="noopener"
+    >http://mirrors.aliyun.com/centos/7.8.2003/isos/x86_64/CentOS-7-x86_64-DVD-2003.iso</a>
+[3]: <a class="link" href="https://www.imcry.vip/usr/uploads/2021/07/678555578.webp"  target="_blank" rel="noopener"
+    >https://www.imcry.vip/usr/uploads/2021/07/678555578.webp</a>
+[4]: <a class="link" href="https://www.imcry.vip/usr/uploads/2021/07/2838803164.webp"  target="_blank" rel="noopener"
+    >https://www.imcry.vip/usr/uploads/2021/07/2838803164.webp</a>
+[5]: <a class="link" href="https://www.imcry.vip/usr/uploads/2021/07/3858776147.webp"  target="_blank" rel="noopener"
+    >https://www.imcry.vip/usr/uploads/2021/07/3858776147.webp</a>
+[6]: <a class="link" href="https://www.imcry.vip/usr/uploads/2021/07/678400665.webp"  target="_blank" rel="noopener"
+    >https://www.imcry.vip/usr/uploads/2021/07/678400665.webp</a>
+[7]: <a class="link" href="https://www.imcry.vip/usr/uploads/2021/07/2316249582.webp"  target="_blank" rel="noopener"
+    >https://www.imcry.vip/usr/uploads/2021/07/2316249582.webp</a>
+[8]: <a class="link" href="https://www.imcry.vip/usr/uploads/2021/07/1434088440.webp"  target="_blank" rel="noopener"
+    >https://www.imcry.vip/usr/uploads/2021/07/1434088440.webp</a>
+[9]: <a class="link" href="https://www.imcry.vip/usr/uploads/2021/07/3056988832.webp"  target="_blank" rel="noopener"
+    >https://www.imcry.vip/usr/uploads/2021/07/3056988832.webp</a>
+[10]: <a class="link" href="https://www.imcry.vip/usr/uploads/2021/07/4268917899.webp"  target="_blank" rel="noopener"
+    >https://www.imcry.vip/usr/uploads/2021/07/4268917899.webp</a>
+[11]: <a class="link" href="https://www.imcry.vip/usr/uploads/2021/07/3972582907.webp"  target="_blank" rel="noopener"
+    >https://www.imcry.vip/usr/uploads/2021/07/3972582907.webp</a>
+[12]: <a class="link" href="https://www.imcry.vip/usr/uploads/2021/07/3322890046.webp"  target="_blank" rel="noopener"
+    >https://www.imcry.vip/usr/uploads/2021/07/3322890046.webp</a>
+[13]: <a class="link" href="https://www.imcry.vip/usr/uploads/2021/07/1797721442.webp"  target="_blank" rel="noopener"
+    >https://www.imcry.vip/usr/uploads/2021/07/1797721442.webp</a>
+[14]: <a class="link" href="https://www.imcry.vip/usr/uploads/2021/07/601462032.webp"  target="_blank" rel="noopener"
+    >https://www.imcry.vip/usr/uploads/2021/07/601462032.webp</a>
+[15]: <a class="link" href="https://www.imcry.vip/usr/uploads/2021/07/3698049981.webp"  target="_blank" rel="noopener"
+    >https://www.imcry.vip/usr/uploads/2021/07/3698049981.webp</a>
+[16]: <a class="link" href="https://www.imcry.vip/usr/uploads/2021/07/3085234550.webp"  target="_blank" rel="noopener"
+    >https://www.imcry.vip/usr/uploads/2021/07/3085234550.webp</a>
+[17]: <a class="link" href="https://www.imcry.vip/usr/uploads/2021/07/402238580.webp"  target="_blank" rel="noopener"
+    >https://www.imcry.vip/usr/uploads/2021/07/402238580.webp</a>
+[18]: <a class="link" href="https://www.imcry.vip/usr/uploads/2021/07/262899217.webp"  target="_blank" rel="noopener"
+    >https://www.imcry.vip/usr/uploads/2021/07/262899217.webp</a>
+[19]: <a class="link" href="https://www.imcry.vip/usr/uploads/2021/07/1813834367.webp"  target="_blank" rel="noopener"
+    >https://www.imcry.vip/usr/uploads/2021/07/1813834367.webp</a>
+[20]: <a class="link" href="https://www.imcry.vip/usr/uploads/2021/07/2681803178.webp"  target="_blank" rel="noopener"
+    >https://www.imcry.vip/usr/uploads/2021/07/2681803178.webp</a>
+[21]: <a class="link" href="https://www.imcry.vip/usr/uploads/2021/07/3780451598.webp"  target="_blank" rel="noopener"
+    >https://www.imcry.vip/usr/uploads/2021/07/3780451598.webp</a>
+[22]: <a class="link" href="https://www.imcry.vip/usr/uploads/2021/07/4102574371.webp"  target="_blank" rel="noopener"
+    >https://www.imcry.vip/usr/uploads/2021/07/4102574371.webp</a>
+[23]: <a class="link" href="https://www.imcry.vip/usr/uploads/2021/07/3700007738.webp"  target="_blank" rel="noopener"
+    >https://www.imcry.vip/usr/uploads/2021/07/3700007738.webp</a>
+[26]: <a class="link" href="https://www.imcry.vip/usr/uploads/2021/07/3304013257.webp"  target="_blank" rel="noopener"
+    >https://www.imcry.vip/usr/uploads/2021/07/3304013257.webp</a></p>
+
+</section>
+
+
+    <footer class="article-meta article-footer">
+    
+    <section class="article-tags">
+        
+            <a href="/tags/windows/">Windows</a>
+        
+    </section>
+
+
+    </footer>
+
+
+    
+</article>
+
+    
+
+    
+
+     
+    
+        
+
+        <div class="disqus-container">
+    
+</div>
+
+<style>
+    .disqus-container {
+        background-color: var(--card-background);
+        border-radius: var(--card-border-radius);
+        box-shadow: var(--shadow-l1);
+        padding: var(--card-padding);
+    }
+</style>
+
+<script>
+    window.addEventListener('onColorSchemeChange', (e) => {
+        if (typeof DISQUS == 'object') {
+            DISQUS.reset({
+                reload: true
+            });
+        }
+    })
+</script>
+
+    
+
+    <footer class="site-footer">
+    <section class="copyright">
+        &copy; 
+        
+        2026 瞎几把扯
+    </section>
+    
+    <section class="powerby">
+         <br />
+        
+    </section>
+</footer>
+
+
+    
+
+
+
+<script type="module">
+    import gallery from '\/ts\/gallery.js';
+
+    const articleContent = document.querySelector('.article-content');
+    const shouldLoad = articleContent && (articleContent.querySelectorAll('figure').length > 0 || articleContent.querySelectorAll('img.gallery-image').length > 0);
+    
+    if (shouldLoad) {
+        gallery(articleContent);
+
+        const PhotoSwipeLightbox = (await import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe-lightbox.esm.min.js")).default;
+        const styleHref = "https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.css";
+
+        const styleTag = document.createElement('link');
+        styleTag.rel = 'stylesheet';
+        styleTag.href = styleHref;
+        document.head.appendChild(styleTag);
+
+        const lightbox = new PhotoSwipeLightbox({
+            gallerySelector: '.article-content',
+            childSelector: 'figure a.image-link',
+            pswpModule: () => import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.esm.min.js")
+        });
+        lightbox.init();
+    }
+</script>
+
+    
+
+            </main>
+        </div>
+        
+<script type="text/javascript" src="/ts/main.d00997a2f4a6ce525f496da0c3ae6ad392b0468b8a9024f23309fdfc75c67a35.js" defer></script>
+
+
+    </body>
+</html>

@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Tags on 瞎几把扯</title>
+        <link>https://example.org/tags/</link>
+        <description>Recent content in Tags on 瞎几把扯</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <lastBuildDate>Sat, 09 May 2026 22:10:00 +0800</lastBuildDate><atom:link href="https://example.org/tags/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>Geofabrik</title>
+            <link>https://example.org/tags/geofabrik/</link>
+            <pubDate>Sat, 09 May 2026 22:10:00 +0800</pubDate>
+            <guid>https://example.org/tags/geofabrik/</guid>
+            <description></description>
+        </item><item>
+            <title>Shp</title>
+            <link>https://example.org/tags/shp/</link>
+            <pubDate>Sat, 09 May 2026 22:10:00 +0800</pubDate>
+            <guid>https://example.org/tags/shp/</guid>
+            <description></description>
+        </item><item>
+            <title>Handsome</title>
+            <link>https://example.org/tags/handsome/</link>
+            <pubDate>Fri, 08 May 2026 21:35:00 +0800</pubDate>
+            <guid>https://example.org/tags/handsome/</guid>
+            <description></description>
+        </item><item>
+            <title>Go</title>
+            <link>https://example.org/tags/go/</link>
+            <pubDate>Sat, 03 Jan 2026 23:58:02 +0800</pubDate>
+            <guid>https://example.org/tags/go/</guid>
+            <description></description>
+        </item><item>
+            <title>Linux</title>
+            <link>https://example.org/tags/linux/</link>
+            <pubDate>Sat, 03 Jan 2026 23:58:02 +0800</pubDate>
+            <guid>https://example.org/tags/linux/</guid>
+            <description></description>
+        </item><item>
+            <title>Windows</title>
+            <link>https://example.org/tags/windows/</link>
+            <pubDate>Sat, 03 Jan 2026 23:58:02 +0800</pubDate>
+            <guid>https://example.org/tags/windows/</guid>
+            <description></description>
+        </item><item>
+            <title>Npm</title>
+            <link>https://example.org/tags/npm/</link>
+            <pubDate>Sun, 21 Sep 2025 03:41:00 +0800</pubDate>
+            <guid>https://example.org/tags/npm/</guid>
+            <description></description>
+        </item><item>
+            <title>Npmmirror</title>
+            <link>https://example.org/tags/npmmirror/</link>
+            <pubDate>Sun, 21 Sep 2025 03:41:00 +0800</pubDate>
+            <guid>https://example.org/tags/npmmirror/</guid>
+            <description></description>
+        </item><item>
+            <title>镜像站</title>
+            <link>https://example.org/tags/%E9%95%9C%E5%83%8F%E7%AB%99/</link>
+            <pubDate>Sun, 21 Sep 2025 03:41:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E9%95%9C%E5%83%8F%E7%AB%99/</guid>
+            <description></description>
+        </item><item>
+            <title>React</title>
+            <link>https://example.org/tags/react/</link>
+            <pubDate>Sun, 17 Aug 2025 02:01:00 +0800</pubDate>
+            <guid>https://example.org/tags/react/</guid>
+            <description></description>
+        </item><item>
+            <title>Vscode</title>
+            <link>https://example.org/tags/vscode/</link>
+            <pubDate>Sun, 17 Aug 2025 02:01:00 +0800</pubDate>
+            <guid>https://example.org/tags/vscode/</guid>
+            <description></description>
+        </item><item>
+            <title>Fastapi</title>
+            <link>https://example.org/tags/fastapi/</link>
+            <pubDate>Sat, 16 Aug 2025 02:41:17 +0800</pubDate>
+            <guid>https://example.org/tags/fastapi/</guid>
+            <description></description>
+        </item><item>
+            <title>Jsdelivr</title>
+            <link>https://example.org/tags/jsdelivr/</link>
+            <pubDate>Sat, 16 Aug 2025 02:41:17 +0800</pubDate>
+            <guid>https://example.org/tags/jsdelivr/</guid>
+            <description></description>
+        </item><item>
+            <title>Python</title>
+            <link>https://example.org/tags/python/</link>
+            <pubDate>Sat, 16 Aug 2025 02:41:17 +0800</pubDate>
+            <guid>https://example.org/tags/python/</guid>
+            <description></description>
+        </item><item>
+            <title>递归</title>
+            <link>https://example.org/tags/%E9%80%92%E5%BD%92/</link>
+            <pubDate>Mon, 20 Jan 2025 03:07:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E9%80%92%E5%BD%92/</guid>
+            <description></description>
+        </item><item>
+            <title>算法</title>
+            <link>https://example.org/tags/%E7%AE%97%E6%B3%95/</link>
+            <pubDate>Mon, 20 Jan 2025 03:07:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E7%AE%97%E6%B3%95/</guid>
+            <description></description>
+        </item><item>
+            <title>Socket</title>
+            <link>https://example.org/tags/socket/</link>
+            <pubDate>Fri, 17 Jan 2025 19:26:00 +0800</pubDate>
+            <guid>https://example.org/tags/socket/</guid>
+            <description></description>
+        </item><item>
+            <title>多线程</title>
+            <link>https://example.org/tags/%E5%A4%9A%E7%BA%BF%E7%A8%8B/</link>
+            <pubDate>Thu, 16 Jan 2025 19:50:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E5%A4%9A%E7%BA%BF%E7%A8%8B/</guid>
+            <description></description>
+        </item><item>
+            <title>设计模式</title>
+            <link>https://example.org/tags/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/</link>
+            <pubDate>Wed, 15 Jan 2025 02:39:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/</guid>
+            <description></description>
+        </item><item>
+            <title>装饰器</title>
+            <link>https://example.org/tags/%E8%A3%85%E9%A5%B0%E5%99%A8/</link>
+            <pubDate>Tue, 14 Jan 2025 18:07:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E8%A3%85%E9%A5%B0%E5%99%A8/</guid>
+            <description></description>
+        </item><item>
+            <title>闭包</title>
+            <link>https://example.org/tags/%E9%97%AD%E5%8C%85/</link>
+            <pubDate>Mon, 13 Jan 2025 22:59:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E9%97%AD%E5%8C%85/</guid>
+            <description></description>
+        </item><item>
+            <title>2025</title>
+            <link>https://example.org/tags/2025/</link>
+            <pubDate>Wed, 01 Jan 2025 00:09:33 +0800</pubDate>
+            <guid>https://example.org/tags/2025/</guid>
+            <description></description>
+        </item><item>
+            <title>ArcGis</title>
+            <link>https://example.org/tags/arcgis/</link>
+            <pubDate>Sun, 01 Oct 2023 13:42:00 +0800</pubDate>
+            <guid>https://example.org/tags/arcgis/</guid>
+            <description></description>
+        </item><item>
+            <title>Depthmap</title>
+            <link>https://example.org/tags/depthmap/</link>
+            <pubDate>Sun, 01 Oct 2023 13:42:00 +0800</pubDate>
+            <guid>https://example.org/tags/depthmap/</guid>
+            <description></description>
+        </item><item>
+            <title>CAD</title>
+            <link>https://example.org/tags/cad/</link>
+            <pubDate>Sun, 11 Jun 2023 17:13:00 +0800</pubDate>
+            <guid>https://example.org/tags/cad/</guid>
+            <description></description>
+        </item><item>
+            <title>空间句法</title>
+            <link>https://example.org/tags/%E7%A9%BA%E9%97%B4%E5%8F%A5%E6%B3%95/</link>
+            <pubDate>Sun, 11 Jun 2023 17:13:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E7%A9%BA%E9%97%B4%E5%8F%A5%E6%B3%95/</guid>
+            <description></description>
+        </item><item>
+            <title>轴线图</title>
+            <link>https://example.org/tags/%E8%BD%B4%E7%BA%BF%E5%9B%BE/</link>
+            <pubDate>Thu, 08 Jun 2023 11:15:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E8%BD%B4%E7%BA%BF%E5%9B%BE/</guid>
+            <description></description>
+        </item><item>
+            <title>卫星图</title>
+            <link>https://example.org/tags/%E5%8D%AB%E6%98%9F%E5%9B%BE/</link>
+            <pubDate>Wed, 17 May 2023 19:15:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E5%8D%AB%E6%98%9F%E5%9B%BE/</guid>
+            <description></description>
+        </item><item>
+            <title>Google</title>
+            <link>https://example.org/tags/google/</link>
+            <pubDate>Mon, 15 May 2023 16:22:00 +0800</pubDate>
+            <guid>https://example.org/tags/google/</guid>
+            <description></description>
+        </item><item>
+            <title>GoogleTranslate</title>
+            <link>https://example.org/tags/googletranslate/</link>
+            <pubDate>Mon, 15 May 2023 16:22:00 +0800</pubDate>
+            <guid>https://example.org/tags/googletranslate/</guid>
+            <description></description>
+        </item><item>
+            <title>SketchUp</title>
+            <link>https://example.org/tags/sketchup/</link>
+            <pubDate>Mon, 04 Jul 2022 17:21:00 +0800</pubDate>
+            <guid>https://example.org/tags/sketchup/</guid>
+            <description></description>
+        </item><item>
+            <title>油猴</title>
+            <link>https://example.org/tags/%E6%B2%B9%E7%8C%B4/</link>
+            <pubDate>Wed, 29 Jun 2022 03:55:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E6%B2%B9%E7%8C%B4/</guid>
+            <description></description>
+        </item><item>
+            <title>被锁</title>
+            <link>https://example.org/tags/%E8%A2%AB%E9%94%81/</link>
+            <pubDate>Wed, 29 Jun 2022 02:25:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E8%A2%AB%E9%94%81/</guid>
+            <description></description>
+        </item><item>
+            <title>烧烤</title>
+            <link>https://example.org/tags/%E7%83%A7%E7%83%A4/</link>
+            <pubDate>Wed, 29 Jun 2022 02:25:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E7%83%A7%E7%83%A4/</guid>
+            <description></description>
+        </item><item>
+            <title>洗澡</title>
+            <link>https://example.org/tags/%E6%B4%97%E6%BE%A1/</link>
+            <pubDate>Wed, 29 Jun 2022 02:25:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E6%B4%97%E6%BE%A1/</guid>
+            <description></description>
+        </item><item>
+            <title>NetFrameWork</title>
+            <link>https://example.org/tags/netframework/</link>
+            <pubDate>Sun, 18 Jul 2021 05:05:00 +0800</pubDate>
+            <guid>https://example.org/tags/netframework/</guid>
+            <description></description>
+        </item><item>
+            <title>公测</title>
+            <link>https://example.org/tags/%E5%85%AC%E6%B5%8B/</link>
+            <pubDate>Tue, 06 Jul 2021 10:42:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E5%85%AC%E6%B5%8B/</guid>
+            <description></description>
+        </item><item>
+            <title>鸿蒙</title>
+            <link>https://example.org/tags/%E9%B8%BF%E8%92%99/</link>
+            <pubDate>Tue, 06 Jul 2021 10:42:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E9%B8%BF%E8%92%99/</guid>
+            <description></description>
+        </item><item>
+            <title>华为</title>
+            <link>https://example.org/tags/%E5%8D%8E%E4%B8%BA/</link>
+            <pubDate>Tue, 06 Jul 2021 10:42:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E5%8D%8E%E4%B8%BA/</guid>
+            <description></description>
+        </item><item>
+            <title>白嫖</title>
+            <link>https://example.org/tags/%E7%99%BD%E5%AB%96/</link>
+            <pubDate>Thu, 17 Jun 2021 12:55:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E7%99%BD%E5%AB%96/</guid>
+            <description></description>
+        </item><item>
+            <title>腾讯加速器</title>
+            <link>https://example.org/tags/%E8%85%BE%E8%AE%AF%E5%8A%A0%E9%80%9F%E5%99%A8/</link>
+            <pubDate>Thu, 17 Jun 2021 12:55:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E8%85%BE%E8%AE%AF%E5%8A%A0%E9%80%9F%E5%99%A8/</guid>
+            <description></description>
+        </item><item>
+            <title>日记</title>
+            <link>https://example.org/tags/%E6%97%A5%E8%AE%B0/</link>
+            <pubDate>Thu, 25 Jun 2020 22:14:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E6%97%A5%E8%AE%B0/</guid>
+            <description></description>
+        </item><item>
+            <title>宽带提速</title>
+            <link>https://example.org/tags/%E5%AE%BD%E5%B8%A6%E6%8F%90%E9%80%9F/</link>
+            <pubDate>Thu, 25 Jun 2020 00:44:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E5%AE%BD%E5%B8%A6%E6%8F%90%E9%80%9F/</guid>
+            <description></description>
+        </item><item>
+            <title>高考</title>
+            <link>https://example.org/tags/%E9%AB%98%E8%80%83/</link>
+            <pubDate>Sat, 20 Jun 2020 23:11:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E9%AB%98%E8%80%83/</guid>
+            <description></description>
+        </item><item>
+            <title>历史</title>
+            <link>https://example.org/tags/%E5%8E%86%E5%8F%B2/</link>
+            <pubDate>Sat, 20 Jun 2020 23:11:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E5%8E%86%E5%8F%B2/</guid>
+            <description></description>
+        </item><item>
+            <title>资料</title>
+            <link>https://example.org/tags/%E8%B5%84%E6%96%99/</link>
+            <pubDate>Sat, 20 Jun 2020 23:11:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E8%B5%84%E6%96%99/</guid>
+            <description></description>
+        </item><item>
+            <title>接码</title>
+            <link>https://example.org/tags/%E6%8E%A5%E7%A0%81/</link>
+            <pubDate>Sat, 23 May 2020 23:56:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E6%8E%A5%E7%A0%81/</guid>
+            <description></description>
+        </item><item>
+            <title>Typecho</title>
+            <link>https://example.org/tags/typecho/</link>
+            <pubDate>Mon, 11 May 2020 13:42:00 +0800</pubDate>
+            <guid>https://example.org/tags/typecho/</guid>
+            <description></description>
+        </item><item>
+            <title>SKEY&amp;P_skey</title>
+            <link>https://example.org/tags/skeyp_skey/</link>
+            <pubDate>Sun, 10 May 2020 16:33:00 +0800</pubDate>
+            <guid>https://example.org/tags/skeyp_skey/</guid>
+            <description></description>
+        </item><item>
+            <title>Amh</title>
+            <link>https://example.org/tags/amh/</link>
+            <pubDate>Mon, 04 May 2020 02:28:00 +0800</pubDate>
+            <guid>https://example.org/tags/amh/</guid>
+            <description></description>
+        </item><item>
+            <title>Kangle</title>
+            <link>https://example.org/tags/kangle/</link>
+            <pubDate>Mon, 04 May 2020 02:28:00 +0800</pubDate>
+            <guid>https://example.org/tags/kangle/</guid>
+            <description></description>
+        </item><item>
+            <title>部长666</title>
+            <link>https://example.org/tags/%E9%83%A8%E9%95%BF666/</link>
+            <pubDate>Mon, 02 Mar 2020 21:23:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E9%83%A8%E9%95%BF666/</guid>
+            <description></description>
+        </item><item>
+            <title>教学通</title>
+            <link>https://example.org/tags/%E6%95%99%E5%AD%A6%E9%80%9A/</link>
+            <pubDate>Mon, 02 Mar 2020 21:23:00 +0800</pubDate>
+            <guid>https://example.org/tags/%E6%95%99%E5%AD%A6%E9%80%9A/</guid>
+            <description></description>
+        </item></channel>
+</rss>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>镜像站 on 瞎几把扯</title>
+        <link>https://example.org/tags/%E9%95%9C%E5%83%8F%E7%AB%99/</link>
+        <description>Recent content in 镜像站 on 瞎几把扯</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <lastBuildDate>Sun, 21 Sep 2025 03:41:00 +0800</lastBuildDate><atom:link href="https://example.org/tags/%E9%95%9C%E5%83%8F%E7%AB%99/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>修改npm镜像地址</title>
+            <link>https://example.org/post/330/</link>
+            <pubDate>Sun, 21 Sep 2025 03:41:00 +0800</pubDate>
+            <guid>https://example.org/post/330/</guid>
+            <description>&lt;p&gt;切换至&lt;code&gt;npmmirror&lt;/code&gt;镜像&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;npm config set registry https://registry.npmmirror.com&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;h1 id=&#34;清除-npm-缓存&#34;&gt;清除 npm 缓存&#xD;&#xA;&lt;/h1&gt;&lt;p&gt;强制清除 npm 的本地缓存，然后再重新安装依赖，解决因缓存导致的证书验证问题&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;npm cache clean --force&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;h1 id=&#34;更新-npm&#34;&gt;更新 npm&#xD;&#xA;&lt;/h1&gt;&lt;p&gt;将 npm 更新到最新版本，然后再尝试安装&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;npm install -g npm&#xA;&lt;/code&gt;&lt;/pre&gt;</description>
+        </item></channel>
+</rss>
